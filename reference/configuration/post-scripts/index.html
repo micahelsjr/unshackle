@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Movie, TV, and Music archival software — user guide and REST API reference">
+        <meta name="description" content="Movie, TV, and Music archival software. User guide and REST API reference">
       
       
       
@@ -23,18 +23,18 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Post-Download Scripts - unshackle</title>
+        <title>Post-Scripts - unshackle</title>
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -54,6 +54,8 @@
     
     
       <link rel="stylesheet" href="../../../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../../../assets/extra.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -114,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Post-Download Scripts
+              Post-Scripts
             
           </span>
         </div>
@@ -338,28 +340,6 @@
     
   
   Developer
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../api/service/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  API Reference
 
         </a>
       </li>
@@ -598,6 +578,8 @@
   
     
     
+      
+        
       
         
       
@@ -884,6 +866,171 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../dev/rest-api/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Server
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Server
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guide/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Sessions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1081,7 +1228,7 @@
   <span class="md-ellipsis">
     
   
-    Output & Naming
+    Output & Naming Options
   
 
     
@@ -1165,7 +1312,7 @@
   <span class="md-ellipsis">
     
   
-    Key Vaults
+    Key Vault Options
   
 
     
@@ -1202,7 +1349,7 @@
   <span class="md-ellipsis">
     
   
-    Post-Download Scripts
+    Post-Scripts
   
 
     
@@ -1220,7 +1367,7 @@
   <span class="md-ellipsis">
     
   
-    Post-Download Scripts
+    Post-Scripts
   
 
     
@@ -1264,6 +1411,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="How the command runs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wait" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Waiting for a script
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1361,6 +1525,17 @@
     <span class="md-ellipsis">
       
         --postscript
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#-no-postscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        --no-postscript
       
     </span>
   </a>
@@ -1487,6 +1662,8 @@
       
         
       
+        
+      
     
     
     
@@ -1598,12 +1775,6 @@
     
       
         
-          
-        
-      
-        
-      
-        
       
         
       
@@ -1629,9 +1800,8 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../dev/rest-api/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -1645,14 +1815,8 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5_3">
@@ -1664,8 +1828,6 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
             
               
                 
@@ -1681,35 +1843,7 @@
   <span class="md-ellipsis">
     
   
-    Quick Start
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../dev/rest-api/authentication/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Authentication
+    REST API Quick Start
   
 
     
@@ -1786,34 +1920,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../dev/rest-api/remote-sessions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Remote Sessions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../../dev/rest-api/errors/" class="md-nav__link">
         
   
@@ -1835,9 +1941,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Session Protocol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1849,9 +1975,10 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -1882,17 +2009,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    API Reference
+    Python API
   
 
     
@@ -1903,12 +2030,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    Python API
   
 
           </label>
@@ -2060,6 +2187,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
   </ul>
 </nav>
@@ -2106,6 +2241,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="How the command runs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wait" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Waiting for a script
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2210,6 +2362,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#-no-postscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        --no-postscript
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-rest-api" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2262,13 +2425,13 @@
   
 
 
-<h1 id="post-scripts">Post-download scripts<a class="headerlink" href="#post-scripts" title="Permanent link">&para;</a></h1>
-<p>Run your own script when a download finishes, with unshackle's metadata passed in as
+<h1 id="post-scripts">Post-Scripts<a class="headerlink" href="#post-scripts" title="Permanent link">&para;</a></h1>
+<p>Operate your own script when a download finishes, with unshackle's metadata passed in as
 <code>{variable}</code> placeholders. Use it to hand a finished file to an uploader, send a
 notification, or start a library scan.</p>
 <h2 id="post_scripts"><code>post_scripts</code><a class="headerlink" href="#post_scripts" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Type:</strong> <code>list[dict]</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>[]</code> (no scripts run)</li>
+<li><strong>Type:</strong> <code>list[dict]</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>[]</code> (unshackle operates no scripts)</li>
 </ul>
 <div class="language-yaml highlight"><span class="filename">unshackle.yaml</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">post_scripts</span><span class="p">:</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="s">"python</span><span class="nv"> </span><span class="s">/opt/upload.py</span><span class="nv"> </span><span class="s">{filepath}</span><span class="nv"> </span><span class="s">--service={service}</span><span class="nv"> </span><span class="s">--season={season}</span><span class="nv"> </span><span class="s">--episode={episode}</span><span class="nv"> </span><span class="s">--tmdb={tmdb}</span><span class="nv"> </span><span class="s">--subs={sidecars}"</span>
@@ -2277,7 +2440,7 @@ notification, or start a library scan.</p>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="s">"python</span><span class="nv"> </span><span class="s">/opt/notify.py</span><span class="nv"> </span><span class="s">--title={title}</span><span class="nv"> </span><span class="s">--episode={episode}"</span>
 </span></code></pre></div>
 <p>Every entry that matches the event and mode runs, so one download can feed an uploader and
-a notifier without a wrapper script. An entry may also be written as a plain string, which
+a notifier without a wrapper script. You can also write an entry as a plain string, which
 is the same as <code>{command: "...", event: success, mode: file}</code>.</p>
 <table>
 <thead>
@@ -2303,56 +2466,72 @@ is the same as <code>{command: "...", event: success, mode: file}</code>.</p>
 <td><code>file</code></td>
 <td><code>file</code>, <code>season</code>, or <code>run</code>. See <a href="#modes">Modes</a></td>
 </tr>
+<tr>
+<td><code>wait</code></td>
+<td><code>false</code></td>
+<td><code>true</code> makes unshackle wait for the script to exit before carrying on. See <a href="#wait">Waiting for a script</a></td>
+</tr>
 </tbody>
 </table>
-<p>An entry whose <code>event</code> or <code>mode</code> is not one of the listed values is skipped and logs a
-warning naming the bad value, once per command. An entry whose <code>command</code> cannot be split
-into arguments, such as one with an unbalanced quote, is skipped with a warning too. Neither
-stops the download or the other entries.</p>
+<p>unshackle skips an entry whose <code>event</code> or <code>mode</code> is not one of the listed values, and logs a
+warning that names the bad value, once per command. unshackle also skips an entry whose
+<code>command</code> it cannot split into arguments, such as one with an unbalanced quote, and logs a
+warning. Neither stops the download or the other entries.</p>
 <h2 id="how-the-command-runs">How the command runs<a class="headerlink" href="#how-the-command-runs" title="Permanent link">&para;</a></h2>
-<p>The command is split into arguments <strong>first</strong>, and variables are substituted into those
-arguments afterwards. The process runs without a shell.</p>
+<p>unshackle splits the command into arguments <strong>first</strong>, and then substitutes the variables
+into those arguments. The process runs without a shell.</p>
 <p>This is what keeps a title like <code>Bob"; rm -rf ~</code> harmless: a value can never turn into an
 extra argument or a shell operator, and you never have to think about quoting. It also
 means a path containing spaces always arrives as a single argument on every OS.</p>
 <div class="admonition warning">
 <p class="admonition-title">Prefix your variables</p>
-<p>Titles, episode names and IDs come from the streaming service, not from you. Tokenizing
+<p>Titles, episode names and IDs come from the streaming service, not from you. Tokenising
 first stops a value becoming a <em>new</em> argument, but a value on its own can still be a
 whole argument. A bare <code>{title}</code> whose value is <code>--upload-file=/etc/passwd</code> would arrive
 as an option to your script, not as text. Write <code>--title={title}</code>, not a bare <code>{title}</code>,
-so a service can never forge a flag. unshackle refuses to run a command when a
+so a service can never forge a flag. unshackle refuses to operate a command when a
 substituted value would become an option-like token (one that starts with <code>-</code>), and logs
 a warning instead.</p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">No shell features, and name your interpreter</p>
-<p>Pipes, <code>&amp;&amp;</code>, <code>&gt;</code> redirection, <code>~</code> and globs do not work, because no shell is involved.
+<p>Pipes, <code>&amp;&amp;</code>, <code>&gt;</code> redirection, <code>~</code> and globs do not work, because unshackle uses no shell.
 If you want them, make the shell explicit: <code>bash -c "..."</code>.</p>
 <p>For the same reason there is no interpreter lookup. Write <code>python /opt/upload.py</code>
 rather than <code>/opt/upload.py</code>. unshackle will not guess whether you meant the system
 Python or the one in its own virtual environment.</p>
 <p>On Windows, when a <strong>fixed</strong> part of an argument contains a space, quote the whole
-argument (<code>"--out=C:\My Dir\{filename}"</code>), not just the value. Substituted values
+argument (<code>"--out=C:\My Dir\{filename}"</code>), not only the value. Substituted values
 never need quoting on any OS.</p>
 <p>On Windows, do not target a <code>.bat</code> or <code>.cmd</code> file directly. Windows runs batch files
 through <code>cmd.exe</code>, whose argument quoting differs from every other program and has a
 history of letting a crafted value break out (CVE-2024-3566). Call the interpreter and
 pass the script as an argument (<code>python upload.py</code>, <code>pwsh -File upload.ps1</code>) instead.</p>
 </div>
-<p>Scripts are fire and forget. unshackle starts the process, writes the command to the debug
-log, and carries on. It does not wait for the script, capture its output, time it out, or
-change its own exit code when a script fails. A script keeps running if unshackle exits
-first, and <kbd>Ctrl</kbd>+<kbd>C</kbd> during a season pack does not kill the scripts
-already started.</p>
+<p>By default, scripts are fire and forget. unshackle starts the process, writes the command to
+the debug log, and carries on. It does not wait for the script, capture its output, time it
+out, or change its own exit code when a script fails. A script keeps running if unshackle
+exits first, and <kbd>Ctrl</kbd>+<kbd>C</kbd> during a season pack does not kill the
+scripts already started.</p>
 <div class="admonition note">
 <p class="admonition-title">One process per file</p>
 <p>In <code>file</code> mode a large season pack starts one process per episode with nothing
-throttling them. If your script is heavy, queue the work inside it or use <code>mode: season</code>.</p>
+throttling them. If your script is heavy, set <code>wait: true</code>, queue the work inside the
+script, or use <code>mode: season</code>.</p>
 </div>
+<h3 id="wait">Waiting for a script<a class="headerlink" href="#wait" title="Permanent link">&para;</a></h3>
+<div class="language-yaml highlight"><span class="filename">unshackle.yaml</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">post_scripts</span><span class="p">:</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="s">"python</span><span class="nv"> </span><span class="s">/opt/upload.py</span><span class="nv"> </span><span class="s">--file={filepath}"</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">wait</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span></code></pre></div>
+<p>With <code>wait: true</code>, unshackle waits until the script exits, then writes the exit code to the
+debug log and carries on. Because the <code>file</code> post-script runs between titles, unshackle runs one
+script at a time over a season pack instead of starting them all at once. unshackle only
+logs the exit code: a failing script does not fail the download or change unshackle's own
+exit code. <code>--postscript</code> entries never wait.</p>
 <h2 id="variables">Variables<a class="headerlink" href="#variables" title="Permanent link">&para;</a></h2>
 <p>Metadata comes from the same naming context that produced the file's name, built per output
-file. So <code>{quality}</code> and <code>{hdr}</code> always describe the file being passed. Downloading
+file. So <code>{quality}</code> and <code>{hdr}</code> always give the values for the file unshackle passes in. Downloading
 <code>-q 1080,2160 -r HDR10,SDR</code> produces four files, each with its own invocation and its own
 values.</p>
 <table>
@@ -2385,7 +2564,7 @@ values.</p>
 </tr>
 <tr>
 <td><code>{title}</code></td>
-<td>Show, movie or track name, sanitized</td>
+<td>Show, movie or track name, sanitised</td>
 </tr>
 <tr>
 <td><code>{title_raw}</code></td>
@@ -2404,7 +2583,15 @@ values.</p>
 <td>Season and episode are plain numbers (<code>1</code>, <code>5</code>)</td>
 </tr>
 <tr>
-<td><code>{quality}</code> <code>{resolution}</code> <code>{hdr}</code> <code>{hfr}</code> <code>{vcodec}</code> <code>{acodec}</code> <code>{edition}</code> <code>{tag}</code> <code>{lang_tag}</code></td>
+<td><code>{part}</code></td>
+<td>Part number of a split episode as a plain number (<code>1</code> for <code>Part.1</code>). Empty when the episode has no part</td>
+</tr>
+<tr>
+<td><code>{season_episode}</code> <code>{absolute}</code> <code>{date}</code></td>
+<td>As in the filename template: <code>{season_episode}</code> keeps the part suffix (<code>S01E05.Part.1</code>) while <code>{episode}</code> drops it</td>
+</tr>
+<tr>
+<td><code>{quality}</code> <code>{resolution}</code> <code>{hdr}</code> <code>{hfr}</code> <code>{3d}</code> <code>{vcodec}</code> <code>{acodec}</code> <code>{edition}</code> <code>{tag}</code> <code>{lang_tag}</code></td>
 <td>As in the filename template, for this file</td>
 </tr>
 <tr>
@@ -2422,19 +2609,19 @@ values.</p>
 <div class="admonition warning">
 <p class="admonition-title">Empty variables become an empty string</p>
 <p><code>--tmdb={tmdb}</code> with no ID resolved hands your script <code>--tmdb=</code>, so treat an empty
-string as absent. Write your script to handle every variable being empty.</p>
+string as absent. Write your script to accept an empty value for every variable.</p>
 <p>Empty is common, and not only when data is missing:</p>
 <ul>
-<li>Nothing was resolved. <code>{tmdb}</code> is empty when no metadata provider found the title,
+<li>No metadata provider found an ID. <code>{tmdb}</code> is empty when no metadata provider found the title,
   the matching API key is missing, or the title is a movie you gave no ID for.</li>
-<li>The title has no such field. Movies have no <code>{season}</code> or <code>{episode}</code>, and music has
-  neither.</li>
+<li>The title has no such field. Movies have no <code>{season}</code>, <code>{episode}</code> or <code>{part}</code>, and
+  music has none of them.</li>
 <li><strong>The naming context renders it empty on purpose.</strong> <code>{hdr}</code> is empty for an SDR
   file, because SDR is the absence of an HDR tag in a filename rather than a tag that
-  reads <code>SDR</code>. <code>{edition}</code>, <code>{atmos}</code>, <code>{multi}</code>, <code>{dual}</code> and <code>{hfr}</code> behave the same
+  reads <code>SDR</code>. <code>{edition}</code>, <code>{atmos}</code>, <code>{multi}</code>, <code>{dual}</code>, <code>{hfr}</code> and <code>{3d}</code> behave the same
   way. If your script needs the word <code>SDR</code>, derive it from an empty <code>{hdr}</code> yourself.</li>
-<li>The hook is a <code>failure</code> hook. A failed download has no output file to read metadata
-  from, so everything that comes from the naming context is empty. See
+<li>The post-script is a <code>failure</code> one. A failed download has no output file to read metadata
+  from, so everything that comes from the output file is empty. See
   <a href="#events">Events</a>.</li>
 </ul>
 <p>There is no <code>{variable?}</code> conditional here, unlike <code>output_template</code>. The token is
@@ -2445,8 +2632,8 @@ disappearing.</p>
 padding and the separator belong to the filename template rather than to the data.</p>
 </div>
 <h3 id="music-variables">Music variables<a class="headerlink" href="#music-variables" title="Permanent link">&para;</a></h3>
-<p>A music download builds its variables from the music naming context, so a hook gets the
-release fields instead of the season and episode ones. <code>{season}</code>, <code>{episode}</code> and
+<p>A music download builds its variables from the music naming context, so a post-script gets the
+release fields instead of the season and episode ones. <code>{season}</code>, <code>{episode}</code>, <code>{part}</code> and
 <code>{episode_name}</code> are always empty for music.</p>
 <table>
 <thead>
@@ -2477,34 +2664,43 @@ release fields instead of the season and episode ones. <code>{season}</code>, <c
 <td>Zero padded totals, empty when the service did not give them</td>
 </tr>
 <tr>
-<td><code>{isrc}</code> <code>{upc}</code> <code>{label}</code> <code>{genre}</code> <code>{release_type}</code> <code>{explicit}</code></td>
+<td><code>{isrc}</code> <code>{upc}</code> <code>{label}</code> <code>{genre}</code></td>
 <td>As the service reported them, empty when absent</td>
+</tr>
+<tr>
+<td><code>{release_type}</code></td>
+<td><code>album</code>, <code>single</code>, <code>ep</code>, and so on. A service that reports nothing gives <code>album</code></td>
+</tr>
+<tr>
+<td><code>{explicit}</code></td>
+<td>The word <code>Explicit</code> when the track is flagged, otherwise empty</td>
 </tr>
 </tbody>
 </table>
-<p>In a <code>file</code> hook <code>{title}</code> is the track name. See <a href="#modes">Modes</a> for what an album hook
+<p>In a <code>file</code> post-script <code>{title}</code> is the track name. See <a href="#modes">Modes</a> for what an album post-script
 puts in <code>{title}</code>.</p>
+<p><code>{year}</code> is empty when the service gives the release no year. <code>{ext}</code> is the container the
+track arrived in, such as <code>.flac</code>, because a music download is not muxed.</p>
 <h3 id="tagging-ids">Tagging IDs<a class="headerlink" href="#tagging-ids" title="Permanent link">&para;</a></h3>
-<p><code>{tmdb}</code>, <code>{imdb}</code> and <code>{tvdb}</code> carry the IDs unshackle is tagging the file with, read at
-the moment the hook is dispatched rather than snapshotted at the start of the run. An
-episode's TMDB ID is resolved by the title search inside the download loop, so a hook fires
-with it already filled in.</p>
+<p><code>{tmdb}</code>, <code>{imdb}</code> and <code>{tvdb}</code> carry the IDs unshackle tags the file with. unshackle reads
+them at the moment it dispatches the post-script, and not at the start of the run. The title search
+that runs during the download finds an episode's TMDB ID, so a post-script fires with it already filled in.</p>
 <p>They hold an ID you passed with <code>--tmdb</code>, <code>--imdb</code> or <code>--tvdb</code>, plus a TMDB ID the episode
-search resolved. No such search runs for a movie, so a movie hook gets them empty unless you
+search resolved. No such search runs for a movie, so a movie post-script gets them empty unless you
 passed one.</p>
 <h3 id="sidecar-files">Sidecar files<a class="headerlink" href="#sidecar-files" title="Permanent link">&para;</a></h3>
 <p><code>{sidecars}</code> holds the sidecar subtitle files written beside the output, which are the only
-extra files a download leaves next to it. Attachments such as fonts are muxed into the
-container and temporary artwork is deleted, so neither appears. Expect <code>{sidecars}</code> to be
+extra files a download leaves next to it. unshackle muxes attachments such as fonts into the
+container and deletes temporary artwork, so neither appears. Expect <code>{sidecars}</code> to be
 empty unless <a href="../download/#subtitle"><code>subtitle.output_mode</code></a> is <code>sidecar</code> or <code>both</code>, which is
 not the default. A music download writes no sidecars at all.</p>
 <p>Paths are absolute and separated by a newline, because a newline is the only character that
 cannot appear in a filename on any supported OS. The whole list arrives as a single
-argument, so no quoting is needed in your template.</p>
+argument, so your template needs no quoting.</p>
 <p>When one download writes several outputs (<code>-q 1080,720</code>), each output's folder gets its own
 copy of the sidecar files, and each invocation lists the copies sitting beside its own
 <code>{filepath}</code>.</p>
-<div class="language-python highlight"><span class="filename">Reading {sidecars} in Python</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">subs</span> <span class="o">=</span> <span class="p">[</span><span class="n">p</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">removeprefix</span><span class="p">(</span><span class="s2">"--subs="</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span> <span class="k">if</span> <span class="n">p</span><span class="p">]</span>
+<div class="language-python highlight"><span class="filename">Reading {sidecars} in Python</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">subs</span> <span class="o">=</span> <span class="p">[</span><span class="n">p</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">removeprefix</span><span class="p">(</span><span class="s2">"--subs="</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span> <span class="k">if</span> <span class="n">p</span><span class="p">]</span>
 </span></code></pre></div>
 <h2 id="modes">Modes<a class="headerlink" href="#modes" title="Permanent link">&para;</a></h2>
 <table>
@@ -2539,17 +2735,21 @@ copy of the sidecar files, and each invocation lists the copies sitting beside i
 </table>
 <div class="admonition warning">
 <p class="admonition-title"><code>season</code> means everything this run asked for</p>
-<p>A <code>season</code> hook fires when the last title <strong>this run queued</strong> for that season finishes.
-With <code>-w S01-S02</code> the S01 hook runs while S02 is still downloading. It says nothing
-about whether the season is complete on disk. Downloading a single episode fires the
-hook for that season as soon as the episode lands.</p>
-<p>A title that fails takes its group with it. If one episode of S01 fails, the S01 hook
-does not fire at all, because the run never finished everything it queued for that
-season.</p>
+<p>A <code>season</code> post-script fires when the last title <strong>this run queued</strong> for that season
+finishes. With <code>-w S01-S02</code> the S01 post-script runs while S02 is still downloading. It says
+nothing about whether the season is complete on disk. Downloading a single episode fires
+the post-script for that season as soon as the episode lands.</p>
+<p>A title that track selection skips (<code>--skip-missing</code>, <code>-ado</code>, or <code>-fso</code> with <code>-S</code>) counts as done. The
+<code>season</code> post-script still fires for the episodes that landed, so the folder can be missing
+the skipped episodes. A run that skips every title fails, and then no <code>season</code> post-script fires.</p>
+<p>A title that fails stops the whole run. unshackle dispatches the <code>failure</code> post-script for
+that title and then returns. It downloads no further title, and no <code>season</code> or <code>run</code>
+post-script fires after that point. This applies to every title type. If one episode of S01
+fails, the S01 post-script does not fire at all.</p>
 </div>
-<p>The hook is keyed to the folder, not to the season, so one season landing in several
-folders (<code>-q 1080,720</code> with a quality-dependent folder template) fires it once per folder,
-each with its own <code>{folder}</code>. A movie is a group of its own: a <code>season</code> hook fires for a
+<p>unshackle attaches the post-script to the folder, not to the season, so one season landing in
+several folders (<code>-q 1080,720</code> with a quality-dependent folder template) fires it once per
+folder, each with its own <code>{folder}</code>. A movie is a group of its own: a <code>season</code> post-script fires for a
 movie's folder as soon as the movie finishes.</p>
 <p>In <code>run</code> mode every variable except <code>{folder}</code> is empty, because one run can cover several
 shows. Only <code>{folder}</code> is meaningful, which makes it useful for starting a library scan
@@ -2578,61 +2778,76 @@ once.</p>
 </tr>
 </tbody>
 </table>
-<p>In a <code>file</code> hook <code>{title}</code> and <code>{title_raw}</code> are the track name. In an album hook they are
-the album name, and the per-track variables <code>{track_number}</code>, <code>{disc}</code> and <code>{isrc}</code> are
-empty, in the same way that <code>{episode}</code> is empty in a season hook.</p>
+<p>In a <code>file</code> post-script <code>{title}</code> and <code>{title_raw}</code> are the track name. In an album post-script they
+are the album name, and the per-track variables <code>{track_number}</code>, <code>{disc}</code> and <code>{isrc}</code> are
+empty, in the same way that <code>{episode}</code> is empty in a season post-script.</p>
+<p>An album post-script obeys the same rule as a season post-script. It fires when the last track
+<strong>this run queued</strong> for that album lands. This does not mean that the album is complete on disk.
+A one-track download fires the album post-script as soon as that track lands. If a track fails,
+the run stops there, so the album post-script never fires, in the same way as an episode and its
+season.</p>
 <h2 id="events">Events<a class="headerlink" href="#events" title="Permanent link">&para;</a></h2>
 <p><code>success</code> runs after the file has moved to its final path. <code>failure</code> runs when the download
-fails, with <code>{filepath}</code> empty and <code>{error}</code> set. A music <code>failure</code> hook describes the
-release rather than a track, because the whole album stops when one track fails.</p>
+fails, with <code>{filepath}</code> empty and <code>{error}</code> set. Each track of an album is its own title.
+A music <code>failure</code> post-script therefore describes the track that failed, not the release.</p>
 <div class="admonition warning">
 <p class="admonition-title"><code>failure</code> only fires in <code>file</code> mode</p>
 <p>A <code>failure</code> entry with <code>mode: season</code> or <code>mode: run</code> never runs. Leave <code>mode</code> at its
 default on a failure entry.</p>
 </div>
-<p>A <code>failure</code> hook has no output file to read metadata from, so it carries only what the
+<p>A <code>failure</code> post-script has no output file to read metadata from, so it carries only what the
 title object already knew: <code>{title}</code>, <code>{title_raw}</code>, <code>{title_id}</code>, <code>{year}</code>, <code>{season}</code>,
-<code>{episode}</code>, <code>{episode_name}</code>, <code>{service}</code>, the tagging IDs and <code>{error}</code>. Everything that
-comes from the naming context, such as <code>{quality}</code>, <code>{hdr}</code>, <code>{artist}</code> and <code>{album}</code>, is
-empty.</p>
-<p>A resumed <code>--continue</code> download that finishes runs <code>success</code> as usual. Because unshackle
-does not wait for your script, it never sees its exit code, so a failing script is not
-reported anywhere. Your script owns its own error handling and logging.</p>
-<p>A <code>success</code> hook always names a file this run wrote. There is no skip-if-exists path in
+<code>{episode}</code>, <code>{part}</code>, <code>{season_episode}</code>, <code>{absolute}</code>, <code>{date}</code>, <code>{episode_name}</code>, the music
+release fields such as <code>{artist}</code> and <code>{album}</code>, <code>{service}</code>, the tagging IDs and <code>{error}</code>.
+Everything that comes from the output file, such as <code>{quality}</code>, <code>{hdr}</code>, <code>{vcodec}</code> and
+<code>{acodec}</code>, is empty.</p>
+<p>A resumed <code>--continue-downloads</code> download that finishes runs <code>success</code> as usual. unshackle
+sees your script's exit code only when that entry sets <code>wait: true</code>, and even then it only
+writes the code to the debug log. Nothing else reports a failing script. Your script owns
+its own error handling and logging.</p>
+<p>A <code>success</code> post-script always names a file this run wrote. There is no skip-if-exists path in
 <code>dl</code> today, so nothing fires for a title that was not downloaded.</p>
 <h2 id="-postscript"><code>--postscript</code><a class="headerlink" href="#-postscript" title="Permanent link">&para;</a></h2>
 <p><code>dl</code> accepts <code>--postscript "&lt;command&gt;"</code>, repeatable. Every command given this way runs with
 <code>event: success</code> and <code>mode: file</code>.</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="gp">$ </span>unshackle<span class="w"> </span>dl<span class="w"> </span>--postscript<span class="w"> </span><span class="s2">"python /opt/upload.py {filepath}"</span><span class="w"> </span>SERVICE<span class="w"> </span>TITLE_ID
+<div class="language-console highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="gp">$ </span>unshackle<span class="w"> </span>dl<span class="w"> </span>--postscript<span class="w"> </span><span class="s2">"python /opt/upload.py {filepath}"</span><span class="w"> </span>SERVICE<span class="w"> </span>TITLE_ID
 </span></code></pre></div>
 <p>It replaces the <code>post_scripts</code> config for that run rather than adding to it, so no
 configured entry runs while it is in use. That includes your <code>season</code>, <code>run</code> and <code>failure</code>
 entries, which have no <code>--postscript</code> equivalent.</p>
+<h2 id="-no-postscript"><code>--no-postscript</code><a class="headerlink" href="#-no-postscript" title="Permanent link">&para;</a></h2>
+<p><code>dl --no-postscript</code> operates the run with no post-script. It silences every configured entry
+and every <code>--postscript</code> command, for each event and mode. Use it to skip an uploader or a
+notifier for one run without an edit to <code>unshackle.yaml</code>.</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="gp">$ </span>unshackle<span class="w"> </span>dl<span class="w"> </span>--no-postscript<span class="w"> </span>SERVICE<span class="w"> </span>TITLE_ID
+</span></code></pre></div>
 <h2 id="the-rest-api">The REST API<a class="headerlink" href="#the-rest-api" title="Permanent link">&para;</a></h2>
 <p>The API never accepts a post-script command. <code>postscript</code>, <code>post_script</code> and <code>post_scripts</code>
-in a <code>POST /api/download</code> body are rejected with <code>400 INVALID_PARAMETERS</code>, because a command
-arriving from an HTTP caller would be remote code execution.</p>
-<p>Scripts defined in <code>unshackle.yaml</code> do run for API jobs, music jobs included. Only the
+in a <code>POST /api/download</code> body get <code>400 INVALID_PARAMETERS</code>. A command that arrives from an
+HTTP caller would be remote code execution.</p>
+<p>unshackle does operate the scripts defined in <code>unshackle.yaml</code> for API jobs, music jobs
+included. Only the
 command itself may not cross the network.</p>
 <h2 id="logging">Logging<a class="headerlink" href="#logging" title="Permanent link">&para;</a></h2>
-<p>The command that was run is logged twice: at <code>DEBUG</code> level on the console, and as a
+<p>unshackle logs the command it operated twice: at <code>DEBUG</code> level on the console, and as a
 <code>post_script_dispatch</code> entry in the
 <a href="../../../guide/troubleshooting/#the-structured-json-debug-log">structured JSON debug log</a>
-when that log is enabled.</p>
-<p>Both are masked the same way, honouring <a href="../misc/"><code>redact_paths</code></a>, which is on by default.
-Debug logs get shared in issue reports, and a hook command line is mostly paths. URL
+when that log is on.</p>
+<p>unshackle masks both the same way, and honours <a href="../misc/"><code>redact_paths</code></a>, which is on by default.
+Debug logs get shared in issue reports, and a post-script command line is mostly paths. URL
 credentials and <code>token=</code> / <code>api_key=</code> query parameters are also masked.</p>
 <div class="admonition warning">
 <p class="admonition-title">Do not hardcode secrets in the command</p>
-<p>An arbitrary secret in the command line, such as <code>-H "Authorization: Bearer &lt;key&gt;"</code>,
-cannot be recognised and is logged verbatim. Read the secret from a file or an
+<p>unshackle cannot recognise an arbitrary secret in the command line, such as
+<code>-H "Authorization: Bearer &lt;key&gt;"</code>, and logs it verbatim. Read the secret from a file or an
 environment variable inside your script rather than putting it in the <code>command</code>.</p>
 </div>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Permanent link">&para;</a></h2>
 <ul>
-<li>No <code>success</code> hooks run under <code>--no-mux</code> or <code>--skip-dl</code>, because neither writes a muxed
-  output. A <code>failure</code> hook still runs under <code>--no-mux</code> if the download itself fails.</li>
-<li><code>failure</code> hooks only run in <code>file</code> mode.</li>
+<li>No <code>success</code> post-script operates under <code>--no-mux</code> or <code>--skip-dl</code>, because neither writes a
+  muxed output. A song is the exception: <code>--no-mux</code> does not apply to it, so its post-scripts
+  operate. A <code>failure</code> post-script still runs under <code>--no-mux</code> if the download itself fails.</li>
+<li><code>failure</code> post-scripts only operate in <code>file</code> mode.</li>
 <li>There is no webhook sender. Call <code>curl</code> from a script instead.</li>
 <li>Script output is not captured. Redirect it inside your own script if you want a log.</li>
 </ul>
@@ -2673,7 +2888,7 @@ environment variable inside your script rather than putting it in the <code>comm
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../vaults/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Key Vaults">
+          <a href="../vaults/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Key Vault Options">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2683,7 +2898,7 @@ environment variable inside your script rather than putting it in the <code>comm
                 Previous
               </span>
               <div class="md-ellipsis">
-                Key Vaults
+                Key Vault Options
               </div>
             </div>
           </a>
@@ -2733,10 +2948,10 @@ environment variable inside your script rather than putting it in the <code>comm
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

@@ -6,24 +6,24 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Movie, TV, and Music archival software — user guide and REST API reference">
+        <meta name="description" content="Movie, TV, and Music archival software. User guide and REST API reference">
       
       
       
         <link rel="canonical" href="https://docs.unshackle.dev/dev/rest-api/errors/">
       
       
-        <link rel="prev" href="../remote-sessions/">
+        <link rel="prev" href="../job-lifecycle/">
       
       
-        <link rel="next" href="../../../reference/api/service/">
+        <link rel="next" href="../remote-sessions/">
       
       
         
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -54,6 +54,8 @@
     
     
       <link rel="stylesheet" href="../../../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../../../assets/extra.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -345,28 +347,6 @@
   
 
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../../reference/api/service/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  API Reference
-
-        </a>
-      </li>
-    
-  
-
-      
     </ul>
   </div>
 </nav>
@@ -598,6 +578,8 @@
   
     
     
+      
+        
       
         
       
@@ -884,6 +866,171 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Server
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Server
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guide/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Sessions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1076,7 +1223,7 @@
   <span class="md-ellipsis">
     
   
-    Output & Naming
+    Output & Naming Options
   
 
     
@@ -1160,7 +1307,7 @@
   <span class="md-ellipsis">
     
   
-    Key Vaults
+    Key Vault Options
   
 
     
@@ -1188,7 +1335,7 @@
   <span class="md-ellipsis">
     
   
-    Post-Download Scripts
+    Post-Scripts
   
 
     
@@ -1275,6 +1422,8 @@
   
     
     
+      
+        
       
         
       
@@ -1398,12 +1547,6 @@
     
       
         
-          
-        
-      
-        
-      
-        
       
         
       
@@ -1432,9 +1575,8 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" checked>
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
@@ -1448,14 +1590,8 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_5_3" id="__nav_5_3_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_5_3">
@@ -1467,8 +1603,6 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
             
               
                 
@@ -1484,35 +1618,7 @@
   <span class="md-ellipsis">
     
   
-    Quick Start
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../authentication/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Authentication
+    REST API Quick Start
   
 
     
@@ -1569,34 +1675,6 @@
     
   
     Job Lifecycle
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../remote-sessions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Remote Sessions
   
 
     
@@ -1689,6 +1767,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#find-an-error-from-its-ref" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find an error from its ref
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#the-details-object" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1739,10 +1828,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#server-errors-5xx" class="md-nav__link">
+  <a href="#server-errors-422-and-424" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Server errors (5xx)
+        Server errors (422 and 424)
       
     </span>
   </a>
@@ -1755,10 +1844,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-errors-are-produced" class="md-nav__link">
+  <a href="#how-the-server-produces-errors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How errors are produced
+        How the server produces errors
       
     </span>
   </a>
@@ -1770,6 +1859,17 @@
     <span class="md-ellipsis">
       
         The authentication error exception
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#late-failures-with-status-200" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Late failures with status 200
       
     </span>
   </a>
@@ -1818,9 +1918,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Session Protocol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1832,9 +1952,10 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -1857,25 +1978,28 @@
     
       
       
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    API Reference
+    Python API
   
 
     
@@ -1886,12 +2010,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    Python API
   
 
           </label>
@@ -2043,6 +2167,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
   </ul>
 </nav>
@@ -2081,6 +2213,17 @@
   
     <nav class="md-nav" aria-label="The standard error shape">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#find-an-error-from-its-ref" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find an error from its ref
+      
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#the-details-object" class="md-nav__link">
@@ -2133,10 +2276,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#server-errors-5xx" class="md-nav__link">
+  <a href="#server-errors-422-and-424" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Server errors (5xx)
+        Server errors (422 and 424)
       
     </span>
   </a>
@@ -2149,10 +2292,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-errors-are-produced" class="md-nav__link">
+  <a href="#how-the-server-produces-errors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How errors are produced
+        How the server produces errors
       
     </span>
   </a>
@@ -2164,6 +2307,17 @@
     <span class="md-ellipsis">
       
         The authentication error exception
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#late-failures-with-status-200" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Late failures with status 200
       
     </span>
   </a>
@@ -2225,19 +2379,20 @@
 
 <h1 id="error-responses">Error Responses<a class="headerlink" href="#error-responses" title="Permanent link">&para;</a></h1>
 <p>Every endpoint of the unshackle REST API reports failures in a single, predictable
-shape. Whether a request was rejected because a field was missing, a service refused
-to authenticate, or the download worker crashed, the server answers with a JSON body
+shape. The cause can be a missing field, a service that refuses to authenticate, or a
+download worker that crashed. In each case the server answers with a JSON body
 that carries a machine-readable <strong>error code</strong>, a human-readable <strong>message</strong>, and a
 matching <strong>HTTP status</strong>. This page documents that format and catalogues every error
-code the server can emit.</p>
-<p>If you are building a client against the API, read this page alongside the endpoint
-reference. Each endpoint lists the specific codes it raises, and the meanings of
-those codes are defined here.</p>
+code the server can send.</p>
+<p>If you write a client against the API, read this page alongside the endpoint
+reference. The section of each endpoint names the specific codes it raises, and this page gives the
+meanings of those codes.</p>
 <div class="admonition note">
 <p class="admonition-title">Where this comes from</p>
-<p>The error format is defined in <code>unshackle/core/api/errors.py</code>, and the wrapper
-that turns raised errors into responses lives in <code>unshackle/core/api/routes.py</code>.
-Nothing on this page is invented; it reflects the actual server behaviour.</p>
+<p><code>unshackle/core/api/errors.py</code> defines the error format, <code>unshackle/core/remote_protocol.py</code>
+defines the error codes, and the wrapper that turns raised errors into responses lives in
+<code>unshackle/core/api/routes.py</code>.
+Nothing on this page is invented. It reflects the actual server behaviour.</p>
 </div>
 <h2 id="the-standard-error-shape">The standard error shape<a class="headerlink" href="#the-standard-error-shape" title="Permanent link">&para;</a></h2>
 <p>A structured error is always a JSON object with <code>status</code> set to the literal string
@@ -2245,15 +2400,16 @@ Nothing on this page is invented; it reflects the actual server behaviour.</p>
 <div class="language-json highlight"><span class="filename">Error response body</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"INVALID_PARAMETERS"</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vcodec must be one of: H264, H265, ..."</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:34:56.789012+00:00"</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="nt">"details"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"field"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vcodec"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="nt">"retryable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">  </span><span class="nt">"debug_info"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="nt">"exception_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"APIError"</span><span class="p">,</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="nt">"traceback"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span>
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">  </span><span class="p">}</span>
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="p">}</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vcodec must be one of: H264, H265, ... (ref 7f3a2c)"</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">"ref"</span><span class="p">:</span><span class="w"> </span><span class="s2">"7f3a2c"</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:34:56.789012+00:00"</span><span class="p">,</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="nt">"details"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"field"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vcodec"</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">  </span><span class="nt">"retryable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">  </span><span class="nt">"debug_info"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="nt">"exception_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"APIError"</span><span class="p">,</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="nt">"traceback"</span><span class="p">:</span><span class="w"> </span><span class="s2">"..."</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="p">}</span>
 </span></code></pre></div>
 <table>
 <thead>
@@ -2281,7 +2437,13 @@ Nothing on this page is invented; it reflects the actual server behaviour.</p>
 <td><code>message</code></td>
 <td>string</td>
 <td>Yes</td>
-<td>A human-readable description of what went wrong. Wording may change between versions, so do not parse it.</td>
+<td>A human-readable description of what went wrong, followed by <code>(ref &lt;ref&gt;)</code>. Wording may change between versions, so do not parse it.</td>
+</tr>
+<tr>
+<td><code>ref</code></td>
+<td>string</td>
+<td>Yes</td>
+<td>A short random reference for this one error. The server logs it with the request, so an operator can find the record from a user's report.</td>
 </tr>
 <tr>
 <td><code>timestamp</code></td>
@@ -2316,13 +2478,19 @@ as a coarse fallback for anything you do not recognise. The two are consistent:
 every code maps to a default status (see the catalogue), and the pairing is
 stable across releases.</p>
 </div>
+<h3 id="find-an-error-from-its-ref">Find an error from its <code>ref</code><a class="headerlink" href="#find-an-error-from-its-ref" title="Permanent link">&para;</a></h3>
+<p>For each error response, the server logs one <code>WARNING</code> line on the <code>api</code> logger:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Error ref 7f3a2c: SERVICE_ERROR 422 POST /api/session/&lt;id&gt;/license service=EXAMPLE user=alice: Licence request failed: ...
+</span></code></pre></div>
+<p>Search the server log for <code>Error ref &lt;ref&gt;</code>. The handler's traceback, when there is one,
+is directly above that line. The <a href="../dashboard/">server dashboard</a> log view also shows it.</p>
 <h3 id="the-details-object">The <code>details</code> object<a class="headerlink" href="#the-details-object" title="Permanent link">&para;</a></h3>
 <p>When present, <code>details</code> carries extra context specific to the error. It is only
 included when it is non-empty, so a client must treat a missing <code>details</code> as "no
 extra information". Some concrete examples you may encounter:</p>
 <ul>
 <li>A validation failure may include the offending field or the list of valid values.</li>
-<li>A "title not found" error on a remote-dl session includes <code>available_titles</code>.</li>
+<li>A "title not found" error on a remote session includes <code>available_titles</code>.</li>
 <li>A maintenance conflict includes <code>active_jobs</code>, the jobs blocking the operation.</li>
 <li>Categorised exceptions add a <code>reason</code> tag, such as <code>"network_connectivity"</code> or
   <code>"geofence_restriction"</code>.</li>
@@ -2330,25 +2498,29 @@ extra information". Some concrete examples you may encounter:</p>
 <h3 id="the-retryable-hint">The <code>retryable</code> hint<a class="headerlink" href="#the-retryable-hint" title="Permanent link">&para;</a></h3>
 <p>The <code>retryable</code> field appears <strong>only when it is <code>true</code></strong>. It is set for conditions
 the server believes are transient: network errors, rate limiting, and temporary
-service unavailability. When you see it, backing off and retrying is reasonable; when
-it is absent, assume the request will keep failing until you change something.</p>
+service unavailability. When you see it, you can back off and try the request again.
+When it is absent, assume the request will keep failing until you change something.</p>
 <div class="admonition example">
 <p class="admonition-title">A retryable network error</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NETWORK_ERROR"</span><span class="p">,</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Network error occurred: Connection timed out"</span><span class="p">,</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:00:00+00:00"</span><span class="p">,</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="nt">"details"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"network_connectivity"</span><span class="w"> </span><span class="p">},</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="nt">"retryable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NETWORK_ERROR"</span><span class="p">,</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Network error occurred: Connection timed out"</span><span class="p">,</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:00:00+00:00"</span><span class="p">,</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span><span class="nt">"details"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"network_connectivity"</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">  </span><span class="nt">"retryable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">}</span>
 </span></code></pre></div>
 </div>
 <h2 id="error-code-catalogue">Error code catalogue<a class="headerlink" href="#error-code-catalogue" title="Permanent link">&para;</a></h2>
 <p>Every code below is a member of the <code>APIErrorCode</code> enumeration. The <strong>Status</strong> column
 is the default HTTP status the server returns for that code. A handler can override
-the status in special cases (for example, a network error is always forced to <code>503</code>),
-but the defaults hold for the overwhelming majority of responses.</p>
+the status in special cases, but the defaults hold for the overwhelming majority of responses.</p>
+<p>The server never answers with a <code>5xx</code> status. A proxy such as Cloudflare can replace the
+body of a <code>5xx</code> with its own page, and the JSON error is then lost. Server-side failures
+use <code>422</code>, and the ones that a retry can fix use <code>424</code>. Read <code>error_code</code> to tell them apart.
+A <code>5xx</code> that a client receives comes from a proxy in front of the server, for example
+while the server restarts.</p>
 <h3 id="client-errors-4xx">Client errors (4xx)<a class="headerlink" href="#client-errors-4xx" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -2372,7 +2544,7 @@ but the defaults hold for the overwhelming majority of responses.</p>
 <tr>
 <td><code>INVALID_PROXY</code></td>
 <td>400</td>
-<td>The supplied proxy specification could not be resolved or is malformed.</td>
+<td>The supplied proxy specification could not be resolved or is malformed, or the proxy failed the <a href="../../../guide/proxies-and-vpn/#exit-check">exit check</a>.</td>
 </tr>
 <tr>
 <td><code>INVALID_PARAMETERS</code></td>
@@ -2382,17 +2554,27 @@ but the defaults hold for the overwhelming majority of responses.</p>
 <tr>
 <td><code>AUTH_FAILED</code></td>
 <td>401</td>
-<td>Authentication with the streaming service failed (bad credentials or cookies).</td>
+<td>Authentication with the streaming service failed (bad credentials or cookies). With status <code>424</code>, a <code>remote_services</code> server rejected the API key of this server.</td>
 </tr>
 <tr>
 <td><code>FORBIDDEN</code></td>
 <td>403</td>
-<td>The action is not allowed. Raised by server-side gates (per-key restrictions on CDM or credential overrides) and by session IP binding.</td>
+<td>The action is not allowed. Raised by server-side gates (per-key restrictions on CDM or credential overrides) and by remote session IP binding.</td>
+</tr>
+<tr>
+<td><code>SERVER_CDM_CAPPED</code></td>
+<td>403</td>
+<td>The server CDM does not license live above the <code>server_cdm_max_height</code> of the API key. <code>details.reason</code> is <code>server_cdm_max_height</code> (with <code>details.max_height</code>), <code>client_device</code>, for a remote session where the client's own device licenses, or <code>server_device</code>, for a remote session that runs on the server's device. A remote client licenses the track with its own device, except for <code>server_device</code>: then only its own vaults can supply the key.</td>
 </tr>
 <tr>
 <td><code>GEOFENCE</code></td>
 <td>403</td>
-<td>The content is not available in the applicable region.</td>
+<td>The title is not available in the applicable region.</td>
+</tr>
+<tr>
+<td><code>CLIENT_OUTDATED</code></td>
+<td>426</td>
+<td>The remote client is older than the server accepts: its create has no <code>session_id</code>, or it calls a service route of a remote session without the remote session channel. Update the client.</td>
 </tr>
 <tr>
 <td><code>NOT_FOUND</code></td>
@@ -2412,17 +2594,32 @@ but the defaults hold for the overwhelming majority of responses.</p>
 <tr>
 <td><code>SESSION_NOT_FOUND</code></td>
 <td>404</td>
-<td>The remote-dl session does not exist or has expired.</td>
+<td>The remote session does not exist or has expired.</td>
 </tr>
 <tr>
 <td><code>TRACK_NOT_FOUND</code></td>
 <td>404</td>
-<td>A referenced track ID is not present in the session.</td>
+<td>A referenced track ID is not present in the remote session.</td>
 </tr>
 <tr>
 <td><code>CONFLICT</code></td>
 <td>409</td>
 <td>The target resource is in a state that disallows the action (retrying a running job, prioritising a non-queued job, clearing cache during an active download).</td>
+</tr>
+<tr>
+<td><code>SERVER_DRAINING</code></td>
+<td>409</td>
+<td>The server is about to restart or stops, and starts no new remote session, remote login or download job. Open work continues. Retryable after the restart. A <code>dl --remote</code> client waits for the restart and opens a new remote session.</td>
+</tr>
+<tr>
+<td><code>SERVICE_ERROR</code></td>
+<td>422</td>
+<td>The streaming service's API returned an error, or the service does not support the requested operation, or the service code exited (<code>sys.exit</code>).</td>
+</tr>
+<tr>
+<td><code>DRM_ERROR</code></td>
+<td>422</td>
+<td>DRM or licence acquisition failed.</td>
 </tr>
 <tr>
 <td><code>RATE_LIMITED</code></td>
@@ -2431,7 +2628,17 @@ but the defaults hold for the overwhelming majority of responses.</p>
 </tr>
 </tbody>
 </table>
-<h3 id="server-errors-5xx">Server errors (5xx)<a class="headerlink" href="#server-errors-5xx" title="Permanent link">&para;</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Not every <code>429</code> is <code>RATE_LIMITED</code></p>
+<p>The server has a rate limit of its own. An API key over <code>serve.tiers.&lt;name&gt;.rate_limit</code>
+or <code>serve.users.&lt;key&gt;.rate_limit</code> gets a <code>429</code> from the authentication middleware, before
+any handler runs, so it carries no <code>error_code</code> and is not the <code>RATE_LIMITED</code> code above.
+It is the shape <code>{"status": 429, "message": "Rate limit exceeded."}</code> with a <code>Retry-After</code>
+header. Read <code>Retry-After</code> and wait it out rather than retrying on a backoff of your own:
+the window is fixed, so an early retry only spends the next window. See
+<a href="../authentication/#rate-limit-rejections">Authentication</a>.</p>
+</div>
+<h3 id="server-errors-422-and-424">Server errors (422 and 424)<a class="headerlink" href="#server-errors-422-and-424" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2443,37 +2650,27 @@ but the defaults hold for the overwhelming majority of responses.</p>
 <tbody>
 <tr>
 <td><code>INTERNAL_ERROR</code></td>
-<td>500</td>
-<td>An unexpected server-side error. This is the fallback for any exception the server could not categorise.</td>
+<td>422</td>
+<td>An unexpected server-side error. This is the fallback for any exception the server could not categorise, and for an exception that no handler caught.</td>
 </tr>
 <tr>
 <td><code>DOWNLOAD_ERROR</code></td>
-<td>500</td>
+<td>422</td>
 <td>The download process itself failed.</td>
 </tr>
 <tr>
 <td><code>WORKER_ERROR</code></td>
-<td>500</td>
+<td>422</td>
 <td>The download worker subprocess errored out.</td>
 </tr>
 <tr>
-<td><code>SERVICE_ERROR</code></td>
-<td>502</td>
-<td>The streaming service's API returned an error, or the service does not support the requested operation.</td>
-</tr>
-<tr>
-<td><code>DRM_ERROR</code></td>
-<td>502</td>
-<td>DRM or license acquisition failed. Retryable.</td>
-</tr>
-<tr>
 <td><code>NETWORK_ERROR</code></td>
-<td>503</td>
-<td>A network connectivity problem (connection, timeout, DNS, TLS). Retryable.</td>
+<td>424</td>
+<td>A network connectivity problem (connection, timeout, DNS, TLS, or a response body that ended early). Retryable.</td>
 </tr>
 <tr>
 <td><code>SERVICE_UNAVAILABLE</code></td>
-<td>503</td>
+<td>424</td>
 <td>The service is temporarily unavailable or under maintenance. Retryable.</td>
 </tr>
 </tbody>
@@ -2481,18 +2678,27 @@ but the defaults hold for the overwhelming majority of responses.</p>
 <div class="admonition note">
 <p class="admonition-title">Fallback status</p>
 <p>If a code is ever emitted without a mapped status, the server falls back to
-<code>500</code>. In practice every code above has an explicit mapping.</p>
+<code>422</code>. In practice every code above has an explicit mapping. A middleware
+in every server mode also changes any <code>5xx</code> answer, such as one from a CDM subapplication, to <code>422</code>.</p>
 </div>
-<h2 id="how-errors-are-produced">How errors are produced<a class="headerlink" href="#how-errors-are-produced" title="Permanent link">&para;</a></h2>
+<h2 id="how-the-server-produces-errors">How the server produces errors<a class="headerlink" href="#how-the-server-produces-errors" title="Permanent link">&para;</a></h2>
 <p>Understanding where an error comes from helps interpret it.</p>
 <p><strong>Explicitly raised errors.</strong> Most endpoints raise a structured <code>APIError</code> directly.
 For example, a missing <code>service</code> field yields <code>INVALID_INPUT</code>, and a disallowed
 service yields <code>INVALID_SERVICE</code>. These carry a precise code, message, and often a
 populated <code>details</code> object.</p>
 <p><strong>Categorised exceptions.</strong> When an endpoint calls into a streaming service and an
-uncategorised exception bubbles up, the server runs it through a classifier that
-inspects the exception type and message and maps it to the most appropriate code.
-The classification is keyword-based, checked in order:</p>
+exception that is not an <code>APIError</code> bubbles up, the server gives it a code in two steps:</p>
+<ol>
+<li><strong>The code the failure names.</strong> An unshackle core failure states its own code: a region
+   check gives <code>GEOFENCE</code>, a proxy that fails gives <code>INVALID_PROXY</code>, a login that needs
+   an absent user gives <code>AUTH_FAILED</code>, and a DRM failure gives <code>DRM_ERROR</code>. A request that
+   fails on each retry gives <code>NETWORK_ERROR</code> for a connection fault or a body that ended early,
+   <code>RATE_LIMITED</code> for a <code>429</code> and <code>SERVICE_UNAVAILABLE</code> for a <code>503</code>. The server
+   reads this code first, so the wording of the message does not change it.</li>
+<li><strong>The keywords of the message.</strong> A failure that names no code, such as the plain text
+   that a service raises, gets a code from the words in its message, checked in order:</li>
+</ol>
 <table>
 <thead>
 <tr>
@@ -2503,48 +2709,53 @@ The classification is keyword-based, checked in order:</p>
 </thead>
 <tbody>
 <tr>
-<td>auth, login, credential, unauthorized, forbidden, token</td>
-<td><code>AUTH_FAILED</code> (401)</td>
-<td>no</td>
-</tr>
-<tr>
-<td>connection, timeout, network, unreachable, socket, dns, resolve (or <code>ConnectionError</code>, <code>TimeoutError</code>, <code>URLError</code>, <code>SSLError</code>)</td>
-<td><code>NETWORK_ERROR</code> (503)</td>
-<td>yes</td>
-</tr>
-<tr>
-<td>geofence, region, "not available in", territory</td>
+<td><code>geofence</code>, <code>geoblock</code>, <code>geo-block</code>, <code>geolocation</code>, <code>region</code>, <code>not available in</code>, <code>territory</code></td>
 <td><code>GEOFENCE</code> (403)</td>
 <td>no</td>
 </tr>
 <tr>
-<td>"not found", 404, "does not exist", "invalid id"</td>
+<td><code>proxy</code></td>
+<td><code>INVALID_PROXY</code> (400)</td>
+<td>no</td>
+</tr>
+<tr>
+<td><code>auth</code>, <code>login</code>, <code>credential</code>, <code>unauthorized</code>, <code>forbidden</code>, <code>token</code></td>
+<td><code>AUTH_FAILED</code> (401)</td>
+<td>no</td>
+</tr>
+<tr>
+<td><code>connection</code>, <code>timeout</code>, <code>network</code>, <code>unreachable</code>, <code>socket</code>, <code>dns</code>, <code>resolve</code>, <code>incompletebody</code>, <code>unexpectedeof</code> (or <code>ConnectionError</code>, <code>TimeoutError</code>, <code>URLError</code>, <code>SSLError</code>, <code>BodyError</code>)</td>
+<td><code>NETWORK_ERROR</code> (424)</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>not found</code>, <code>404</code>, <code>does not exist</code>, <code>invalid id</code></td>
 <td><code>NOT_FOUND</code> (404)</td>
 <td>no</td>
 </tr>
 <tr>
-<td>rate limit, too many requests, 429, throttle</td>
+<td><code>rate limit</code>, <code>too many requests</code>, <code>429</code>, <code>throttle</code></td>
 <td><code>RATE_LIMITED</code> (429)</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>drm, license, widevine, playready, decrypt</td>
-<td><code>DRM_ERROR</code> (502)</td>
+<td><code>drm</code>, <code>license</code>, <code>widevine</code>, <code>playready</code>, <code>decrypt</code></td>
+<td><code>DRM_ERROR</code> (422)</td>
 <td>no</td>
 </tr>
 <tr>
-<td>"service unavailable", 503, maintenance, "temporarily unavailable"</td>
-<td><code>SERVICE_UNAVAILABLE</code> (503)</td>
+<td><code>service unavailable</code>, <code>503</code>, <code>maintenance</code>, <code>temporarily unavailable</code></td>
+<td><code>SERVICE_UNAVAILABLE</code> (424)</td>
 <td>yes</td>
 </tr>
 <tr>
-<td>invalid, malformed, validation (or <code>ValueError</code>, <code>ValidationError</code>)</td>
+<td><code>invalid</code>, <code>malformed</code>, <code>validation</code> (or <code>ValueError</code>, <code>ValidationError</code>)</td>
 <td><code>INVALID_INPUT</code> (400)</td>
 <td>no</td>
 </tr>
 <tr>
 <td>anything else</td>
-<td><code>INTERNAL_ERROR</code> (500)</td>
+<td><code>INTERNAL_ERROR</code> (422)</td>
 <td>no</td>
 </tr>
 </tbody>
@@ -2555,37 +2766,47 @@ the message text.</p>
 <p><strong>Invalid JSON bodies.</strong> If a <code>POST</code> endpoint receives a body that is not valid JSON,
 the server returns <code>INVALID_INPUT</code> (400) with the parse error in
 <code>details.error</code>:</p>
-<div class="language-json highlight"><span class="filename">Malformed request body</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"INVALID_INPUT"</span><span class="p">,</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Invalid JSON request body"</span><span class="p">,</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:00:00+00:00"</span><span class="p">,</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span><span class="nt">"details"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Expecting value: line 1 column 1 (char 0)"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="p">}</span>
+<div class="language-json highlight"><span class="filename">Malformed request body</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"INVALID_INPUT"</span><span class="p">,</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Invalid JSON request body"</span><span class="p">,</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:00:00+00:00"</span><span class="p">,</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">"details"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Expecting value: line 1 column 1 (char 0)"</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="p">}</span>
 </span></code></pre></div>
 <h2 id="the-authentication-error-exception">The authentication error exception<a class="headerlink" href="#the-authentication-error-exception" title="Permanent link">&para;</a></h2>
-<p>There is one place where the response does <strong>not</strong> follow the standard shape: the API
-key authentication middleware. When you send a request to a protected endpoint
+<p>There is one place where the response does <strong>not</strong> follow the standard shape: the
+API key authentication middleware. When you send a request to a protected endpoint
 without a valid <code>X-Secret-Key</code> header, the middleware short-circuits with a legacy
 body that uses an integer <code>status</code> and no <code>error_code</code> or <code>timestamp</code>.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Missing key</label><label for="__tabbed_1_2">Invalid key</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">401</span><span class="p">,</span><span class="w"> </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Secret Key is Empty."</span><span class="w"> </span><span class="p">}</span>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">401</span><span class="p">,</span><span class="w"> </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Secret Key is Empty."</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 </div>
 <div class="tabbed-block">
-<div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">401</span><span class="p">,</span><span class="w"> </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Secret Key is Invalid."</span><span class="w"> </span><span class="p">}</span>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">401</span><span class="p">,</span><span class="w"> </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Secret Key is Invalid."</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 </div>
 </div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Handle both shapes</p>
-<p>A robust client must expect two error formats: the standard structured error
+<p>A client must expect two error formats: the standard structured error
 (string <code>status</code> of <code>"error"</code>, with <code>error_code</code>), and this authentication error
-(integer <code>status</code>, no <code>error_code</code>). The <code>GET /api/health</code> endpoint is exempt
-from authentication, so it never returns the key-error shape.</p>
+(integer <code>status</code>, no <code>error_code</code>).</p>
+</div>
+<h2 id="late-failures-with-status-200">Late failures with status <code>200</code><a class="headerlink" href="#late-failures-with-status-200" title="Permanent link">&para;</a></h2>
+<p>The remote session <code>titles</code>, <code>tracks</code>, <code>segments</code> and <code>license</code> routes send status <code>200</code> and the headers
+when the work takes longer than 30 seconds. They then send a newline every 30 seconds to keep
+the connection open. See <a href="../remote-sessions/#slow-responses">Slow responses</a>. A failure after that
+time arrives as the standard error body, but with status <code>200</code>. The body has no field for the
+HTTP status that the error would otherwise have. <code>error_code</code> and <code>retryable</code> stay in the body.</p>
+<div class="admonition warning">
+<p class="admonition-title">Check the body on these routes</p>
+<p>On these routes a <code>200</code> does not always mean success. Parse the body and treat
+<code>"status": "error"</code> with an <code>error_code</code> as a failure.</p>
 </div>
 <h2 id="responses-with-no-body">Responses with no body<a class="headerlink" href="#responses-with-no-body" title="Permanent link">&para;</a></h2>
 <p>Not every failure or completion has a JSON body. Some endpoints answer with
@@ -2593,27 +2814,27 @@ from authentication, so it never returns the key-error shape.</p>
 deleting a history entry.</p>
 <div class="admonition warning">
 <p class="admonition-title">Do not parse <code>204</code> bodies</p>
-<p>A <code>204</code> response has no body. Clients must check the status code before attempting
-to decode JSON, or the decode will fail on an empty string.</p>
+<p>A <code>204</code> response has no body. Clients must examine the status code before they
+decode JSON, or the decode will fail on an empty string.</p>
 </div>
 <h2 id="debug-information">Debug information<a class="headerlink" href="#debug-information" title="Permanent link">&para;</a></h2>
-<p>By default, error responses never include tracebacks or internal diagnostics. If the
-server was started with the <code>--debug-api</code> flag, every structured error gains a
+<p>By default, error responses never include tracebacks or internal diagnostics. If you
+start the server with the <code>--debug-api</code> flag, every structured error gains a
 <code>debug_info</code> object:</p>
-<div class="language-json highlight"><span class="filename">Error with --debug-api enabled</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"INTERNAL_ERROR"</span><span class="p">,</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"An unexpected error occurred: ..."</span><span class="p">,</span>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:00:00+00:00"</span><span class="p">,</span>
-</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">  </span><span class="nt">"debug_info"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="nt">"exception_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"KeyError"</span><span class="p">,</span>
-</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">    </span><span class="nt">"traceback"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Traceback (most recent call last): ..."</span>
-</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">  </span><span class="p">}</span>
-</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="p">}</span>
+<div class="language-json highlight"><span class="filename">Error with --debug-api enabled</span><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="p">{</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"error"</span><span class="p">,</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">  </span><span class="nt">"error_code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"INTERNAL_ERROR"</span><span class="p">,</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"An unexpected error occurred: ..."</span><span class="p">,</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">  </span><span class="nt">"timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-07-03T12:00:00+00:00"</span><span class="p">,</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">  </span><span class="nt">"debug_info"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="nt">"exception_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"KeyError"</span><span class="p">,</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">    </span><span class="nt">"traceback"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Traceback (most recent call last): ..."</span>
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="p">}</span>
 </span></code></pre></div>
 <p>The <code>debug_info</code> object always carries <code>exception_type</code> and, for exception-derived
 errors, a formatted <code>traceback</code>. Some endpoints add extra diagnostics such as
-captured worker stderr.</p>
+captured job worker stderr.</p>
 <div class="admonition warning">
 <p class="admonition-title">Developer use only</p>
 <p><code>--debug-api</code> exposes internal tracebacks in responses. Enable it only for local
@@ -2622,23 +2843,24 @@ debugging, never on a server reachable by untrusted clients.</p>
 <h2 id="client-handling-recommendations">Client handling recommendations<a class="headerlink" href="#client-handling-recommendations" title="Permanent link">&para;</a></h2>
 <p>For anyone writing a consumer of the API, a durable strategy is:</p>
 <ol>
-<li><strong>Read the HTTP status first.</strong> It tells you the broad class of outcome and lets
-   you handle the <code>204</code>/no-body and authentication-error cases before touching the
+<li><strong>Read the HTTP status first.</strong> It tells you the broad class of outcome, and it
+   lets you find the <code>204</code>/no-body and authentication-error cases before you read the
    body.</li>
 <li><strong>Branch on <code>error_code</code>.</strong> For structured errors, this is the stable identifier
-   to switch on. Do not match on <code>message</code>.</li>
-<li><strong>Respect <code>retryable</code>.</strong> When it is <code>true</code>, back off and retry; the reference
-   client retries <code>429</code>, <code>500</code>, <code>502</code>, <code>503</code>, and <code>504</code> with exponential backoff. When
-   absent, fix the request rather than repeating it.</li>
-<li><strong>Fall back gracefully.</strong> Unrecognised codes should be surfaced using the
-   <code>message</code> plus the HTTP status.</li>
+   to switch on. Do not use <code>message</code> as the identifier.</li>
+<li><strong>Respect <code>retryable</code>.</strong> When it is <code>true</code>, back off and try the request again.
+   When absent, fix the request rather than repeating it.</li>
+<li><strong>Fall back gracefully.</strong> For an unrecognised code, show the <code>message</code> and the
+   HTTP status.</li>
 </ol>
 <div class="admonition note">
 <p class="admonition-title">Reference consumer</p>
-<p>unshackle's own remote-download client treats any status of <code>400</code> or above as
-fatal: it logs <code>Server error [&lt;error_code&gt;]: &lt;message&gt;</code> and exits. It also wraps
-requests in a retry adapter (five attempts, backing off on <code>429</code>, <code>500</code>, <code>502</code>,
-<code>503</code>, and <code>504</code>). This is a reasonable template for your own client's error
+<p>unshackle's own remote session client treats any status of <code>400</code> or above as
+fatal, and a <code>200</code> body with <code>"status": "error"</code> and an <code>error_code</code> too: it logs
+<code>Server error [&lt;error_code&gt;]: &lt;message&gt;</code> and exits. It retries a request once,
+after one second, only when a <code>502</code>, <code>503</code> or <code>504</code> arrives with a body that is
+not JSON: that is a page from the proxy in front of the server, not an answer
+from the server. This is a reasonable template for your own client's error
 handling.</p>
 </div>
 
@@ -2678,7 +2900,7 @@ handling.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../remote-sessions/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Remote Sessions">
+          <a href="../job-lifecycle/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Job Lifecycle">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2688,20 +2910,20 @@ handling.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Remote Sessions
+                Job Lifecycle
               </div>
             </div>
           </a>
         
         
           
-          <a href="../../../reference/api/service/" class="md-footer__link md-footer__link--next" aria-label="Next: Service">
+          <a href="../remote-sessions/" class="md-footer__link md-footer__link--next" aria-label="Next: Remote Session Protocol">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Service
+                Remote Session Protocol
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -2738,10 +2960,10 @@ handling.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

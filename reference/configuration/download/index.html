@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Movie, TV, and Music archival software — user guide and REST API reference">
+        <meta name="description" content="Movie, TV, and Music archival software. User guide and REST API reference">
       
       
       
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -54,6 +54,8 @@
     
     
       <link rel="stylesheet" href="../../../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../../../assets/extra.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -345,28 +347,6 @@
   
 
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../api/service/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  API Reference
-
-        </a>
-      </li>
-    
-  
-
-      
     </ul>
   </div>
 </nav>
@@ -598,6 +578,8 @@
   
     
     
+      
+        
       
         
       
@@ -884,6 +866,171 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../dev/rest-api/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Server
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Server
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guide/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Sessions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1114,6 +1261,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="dl">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#service-option-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Service option defaults
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#completion-archive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Completion archive
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1128,6 +1303,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#merge_segments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        merge_segments
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#subtitle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1135,6 +1321,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="subtitle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sdh-engines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SDH engines
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conversion-backends" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conversion backends
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1182,6 +1396,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#hdr10plus_probe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hdr10plus_probe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generate_dv_mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        generate_dv_mode
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1205,7 +1441,7 @@
   <span class="md-ellipsis">
     
   
-    Output & Naming
+    Output & Naming Options
   
 
     
@@ -1289,7 +1525,7 @@
   <span class="md-ellipsis">
     
   
-    Key Vaults
+    Key Vault Options
   
 
     
@@ -1317,7 +1553,7 @@
   <span class="md-ellipsis">
     
   
-    Post-Download Scripts
+    Post-Scripts
   
 
     
@@ -1402,6 +1638,8 @@
   
     
     
+      
+        
       
         
       
@@ -1520,12 +1758,6 @@
     
       
         
-          
-        
-      
-        
-      
-        
       
         
       
@@ -1551,9 +1783,8 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../dev/rest-api/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -1567,14 +1798,8 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5_3">
@@ -1586,8 +1811,6 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
             
               
                 
@@ -1603,35 +1826,7 @@
   <span class="md-ellipsis">
     
   
-    Quick Start
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../dev/rest-api/authentication/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Authentication
+    REST API Quick Start
   
 
     
@@ -1708,34 +1903,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../dev/rest-api/remote-sessions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Remote Sessions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../../dev/rest-api/errors/" class="md-nav__link">
         
   
@@ -1757,9 +1924,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Session Protocol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1771,9 +1958,10 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -1804,17 +1992,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    API Reference
+    Python API
   
 
     
@@ -1825,12 +2013,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    Python API
   
 
           </label>
@@ -1982,6 +2170,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
   </ul>
 </nav>
@@ -2018,6 +2214,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="dl">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#service-option-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Service option defaults
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#completion-archive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Completion archive
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2032,6 +2256,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#merge_segments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        merge_segments
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#subtitle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2039,6 +2274,34 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="subtitle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sdh-engines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SDH engines
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conversion-backends" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conversion backends
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2086,6 +2349,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#hdr10plus_probe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hdr10plus_probe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generate_dv_mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        generate_dv_mode
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2106,17 +2391,18 @@
   
 
 
-<h1 id="download-processing">Download &amp; processing<a class="headerlink" href="#download-processing" title="Permanent link">&para;</a></h1>
+<h1 id="download-processing">Download &amp; Processing<a class="headerlink" href="#download-processing" title="Permanent link">&para;</a></h1>
 <h2 id="dl"><code>dl</code><a class="headerlink" href="#dl" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>dict</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>{}</code></li>
 </ul>
-<p>Persistent defaults for the <code>dl</code> command. The block is used as Click's <code>default_map</code>, so any
-<code>dl</code> flag can be given a default here. See <a href="../../../guide/downloading/">Downloading</a> and the
-<a href="../../../guide/cli-reference/">CLI Reference</a> for what each flag does.</p>
-<p><strong>Key naming.</strong> A key is the flag's long name with dashes replaced by underscores
-(<code>--best-available</code> → <code>best_available</code>, <code>--sub-format</code> → <code>sub_format</code>). A few keys are named
-after the flag's internal destination rather than its visible name; set these exact keys:</p>
+<p>Persistent defaults for the <code>dl</code> command. unshackle uses the block as Click's <code>default_map</code>,
+so you can give any <code>dl</code> flag a default here. See the
+<a href="../../../guide/cli-reference/#dl">CLI Reference</a> for what each flag does.</p>
+<p><strong>Config key naming.</strong> A config key is the flag's long name with dashes replaced by
+underscores (<code>--best-available</code> → <code>best_available</code>, <code>--sub-format</code> → <code>sub_format</code>). A few
+config keys use the flag's internal destination and not its visible name. Set these exact
+config keys:</p>
 <table>
 <thead>
 <tr>
@@ -2138,6 +2424,10 @@ after the flag's internal destination rather than its visible name; set these ex
 <td><code>tmdb_id</code></td>
 </tr>
 <tr>
+<td><code>--tvdb</code></td>
+<td><code>tvdb_id</code></td>
+</tr>
+<tr>
 <td><code>--imdb</code></td>
 <td><code>imdb_id</code></td>
 </tr>
@@ -2155,14 +2445,18 @@ after the flag's internal destination rather than its visible name; set these ex
 </tr>
 <tr>
 <td><code>--cdm-only</code> / <code>--vaults-only</code></td>
-<td><code>cdm_only</code></td>
+<td><code>cdm_only</code> (<code>true</code> for <code>--cdm-only</code>, <code>false</code> for <code>--vaults-only</code>)</td>
+</tr>
+<tr>
+<td><code>--cdm</code></td>
+<td><code>cdm_name</code></td>
 </tr>
 </tbody>
 </table>
 <p><strong>Precedence</strong> (highest first): an explicit CLI flag → a per-service
 <a href="../services/"><code>services.&lt;TAG&gt;.dl</code></a> override → this global <code>dl:</code> block → the built-in
 default. In other words, config only fills in options you did not set on the command line.</p>
-<p>Common keys (a useful subset; every <code>dl</code> flag works):</p>
+<p>Common config keys. This is a useful subset, and every <code>dl</code> flag works:</p>
 <table>
 <thead>
 <tr>
@@ -2213,7 +2507,7 @@ default. In other words, config only fills in options you did not set on the com
 <td><code>range</code></td>
 <td>list</td>
 <td><code>["SDR"]</code></td>
-<td>Colour range(s): <code>SDR</code>, <code>HLG</code>, <code>HDR10</code>, <code>HDR10P</code>, <code>DV</code>, <code>HYBRID</code>.</td>
+<td>Colour range(s): <code>SDR</code>, <code>HLG</code>, <code>HDR10</code>, <code>HDR10P</code>, <code>VIVID</code>, <code>DV</code>, <code>HYBRID</code>.</td>
 </tr>
 <tr>
 <td><code>channels</code></td>
@@ -2228,6 +2522,12 @@ default. In other words, config only fills in options you did not set on the com
 <td>Convert subtitles to this format (<code>srt</code>, <code>vtt</code>, <code>original</code>, ...).</td>
 </tr>
 <tr>
+<td><code>sub_font</code></td>
+<td>str</td>
+<td><em>(unset)</em></td>
+<td>Font for subtitles converted to ASS; implies <code>sub_format: ass</code>. Ignored when <code>sub_format</code> is another format.</td>
+</tr>
+<tr>
 <td><code>forced_subs</code></td>
 <td>bool</td>
 <td><code>false</code></td>
@@ -2240,10 +2540,28 @@ default. In other words, config only fills in options you did not set on the com
 <td>Forced subtitle language(s); implies <code>forced_subs</code>. A <code>-</code> prefix excludes.</td>
 </tr>
 <tr>
-<td><code>no_subs</code> / <code>no_audio</code> / <code>no_chapters</code></td>
+<td><code>forced_subs_only</code></td>
 <td>bool</td>
 <td><code>false</code></td>
-<td>Skip that track type.</td>
+<td>Keep only forced subtitle tracks; implies <code>forced_subs</code>.</td>
+</tr>
+<tr>
+<td><code>audio_description</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>Include descriptive (audio-description) tracks.</td>
+</tr>
+<tr>
+<td><code>audio_description_only</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>Keep only descriptive (audio-description) tracks.</td>
+</tr>
+<tr>
+<td><code>no_subs</code> / <code>no_audio</code> / <code>no_chapters</code> / <code>no_attachments</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>Skip that track type. <code>no_attachments</code> also skips attaching subtitle fonts.</td>
 </tr>
 <tr>
 <td><code>downloads</code></td>
@@ -2273,7 +2591,25 @@ default. In other words, config only fills in options you did not set on the com
 <td><code>best_available</code></td>
 <td>bool</td>
 <td><code>false</code></td>
-<td>Fall back to best quality if the request is unavailable.</td>
+<td>Warn instead of failing when a requested resolution, range, video language, or audio language is missing, or when one DRM system does not license under <code>--all-drm</code>. The CLI flag is <code>--best-available</code>, also spelled <code>--warn-only</code>.</td>
+</tr>
+<tr>
+<td><code>skip_missing</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>Skip a title that misses a required language (<code>require_audio</code>, <code>require_video</code>, <code>require_subs</code>) or a track that a filter asks for, and continue with the next title. A run with one title, or a run that skips every title, still fails. The CLI flag is <code>--skip-missing</code>. For REST API jobs, set it in the <a href="../services/#serve"><code>serve</code></a> block.</td>
+</tr>
+<tr>
+<td><code>license_first</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>Get the content keys of every track of a title before any track of that title downloads. A failed licence stops the run before that title downloads data. The CLI flag is <code>--license-first</code>. A <code>false</code> value does not turn off the <a href="../../api/service/"><code>LICENSE_FIRST</code></a> of a service. For REST API jobs, set it in the <a href="../services/#serve"><code>serve</code></a> block or send <code>license_first</code> in the request.</td>
+</tr>
+<tr>
+<td><code>generate_dv</code></td>
+<td>bool</td>
+<td><code>false</code></td>
+<td>With <code>-r HYBRID</code>, make Dolby Vision from the HDR10+ metadata or the decoded video when a title has no DV track. With <code>-r HDR10</code> or <code>-r HDR10P</code>, make it for that base and ignore a DV track. See <a href="../../../guide/downloading/#dolby-vision-without-a-dv-track">Dolby Vision without a DV track</a>.</td>
 </tr>
 <tr>
 <td><code>proxy</code></td>
@@ -2289,6 +2625,14 @@ default. In other words, config only fills in options you did not set on the com
 </tr>
 </tbody>
 </table>
+<div class="admonition note">
+<p class="admonition-title"><code>no</code> and <code>yes</code> are language tags</p>
+<p>YAML reads a bare <code>no</code> as <code>false</code> and a bare <code>yes</code> as <code>true</code>. unshackle puts both back to
+the tags <code>no</code> (Norwegian) and <code>yes</code> (Nyankpa) in every config key that takes a language: <code>lang</code>,
+<code>v_lang</code>, <code>a_lang</code>, <code>s_lang</code>, <code>forced_s_lang</code>, <code>require_audio</code>, <code>require_video</code>,
+<code>require_subs</code>, <a href="#subtitle"><code>language_priority</code></a>, <a href="#muxing"><code>muxing.default_language</code></a> and
+the <a href="#language_tags"><code>language_tags</code></a> rules. Quotes (<code>lang: "no"</code>) work as well.</p>
+</div>
 <div class="language-yaml highlight"><span class="filename">Global download defaults</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">dl</span><span class="p">:</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">lang</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">en</span><span class="p p-Indicator">]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">quality</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">1080</span><span class="p p-Indicator">]</span>
@@ -2323,41 +2667,151 @@ applies to that service only.</p>
 <div class="admonition note">
 <p class="admonition-title"><code>serve</code> uses these same keys</p>
 <p>The <a href="../services/#serve"><code>serve</code></a> block accepts most of the same <code>dl</code> option keys at its top level
-to set server-wide download defaults for every request it handles. Keys the API does not know
-are ignored there (<code>speed_limit</code>, for example; <code>serve</code> has its own <code>global_speed_limit</code>).</p>
+to set server-wide download defaults for every request it handles. The API ignores the
+config keys it does not know there, <code>speed_limit</code> for example. <code>serve</code> has its own
+<code>global_speed_limit</code>. A <code>serve</code> or <code>services.&lt;TAG&gt;.dl</code> value that the API refuses in a
+request body, <code>workers: 0</code> for example, makes each job that uses it fail at submit with
+<code>400 INVALID_PARAMETERS</code>.</p>
 </div>
+<h3 id="service-option-defaults">Service option defaults<a class="headerlink" href="#service-option-defaults" title="Permanent link">&para;</a></h3>
+<p>A service can have its own options, which <code>unshackle dl &lt;TAG&gt; --help</code> lists. To give one a
+default, add a block under <code>dl:</code> and name it with the service tag.</p>
+<ul>
+<li><strong>Block name:</strong> the tag exactly as you type it on the command line. A <code>dl:</code> block named
+  <code>EXAMPLE1</code> applies to <code>dl EXAMPLE1</code> and not to <code>dl example1</code>.</li>
+<li><strong>Config key:</strong> the option's long name with dashes replaced by underscores (<code>--&lt;word&gt;-&lt;word&gt;</code> →
+  <code>&lt;word&gt;_&lt;word&gt;</code>). Do not use the short flag, and do not keep the dashes: the run ignores an
+  unknown config key without a warning.
+  A service option can store its value under another name, as some <code>dl</code> options do.
+  When a config key has no effect, look for that name in the option's definition in the service code.</li>
+<li><strong>Value:</strong> <code>true</code> for a flag, or the value that you would type after the option.</li>
+</ul>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">dl</span><span class="p">:</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">EXAMPLE1</span><span class="p">:</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nt">extra_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nt">video_profile</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ALL</span>
+</span></code></pre></div>
+<p>The defaults also apply when the service runs on a <a href="../services/#remote_services">remote server</a>,
+with <code>--remote</code> or with <code>services.&lt;TAG&gt;.dl.remote</code>. An option that you type on the command line
+replaces the default. A flag that the config sets to <code>true</code> stays on unless the service gives the
+flag an off form. To turn it off for one run, remove it from the config.</p>
+<p>Do not put service options in <a href="../services/"><code>services.&lt;TAG&gt;.dl</code></a>. That block takes only <code>dl</code>
+options, and it ignores a service option with an <code>Ignoring unknown dl option</code> warning.
+A setting from the service's own <code>config.yaml</code> is not an option: it goes in the service's block
+in <a href="../services/#services"><code>services</code></a>.</p>
+<h3 id="completion-archive">Completion archive<a class="headerlink" href="#completion-archive" title="Permanent link">&para;</a></h3>
+<p><code>dl.skip_existing: true</code> opts CLI downloads into an append-only completion archive under
+<code>directories.cache/download-archive/cli.jsonl</code>. <code>--skip-existing</code> enables it for one run;
+<code>--force</code> bypasses its check and still records successful full outputs when the archive is enabled.</p>
+<p>A receipt holds the canonical service tag, title ID (string or integer), and the resolved video
+quality, range and codec. Selection runs normally before checking the archive: a best-available
+720p result can match 720p again, but a later 1080p selection downloads. A different quality,
+range or codec does not match. All selected variants must have receipts to skip the title.
+A higher resolution does not satisfy an explicitly lower request.</p>
+<p>Receipts are written only after a full movie/episode has been muxed and its output files have
+been published. Samples, <code>--skip-dl</code>, <code>--no-mux</code>, track-only and omitted-track modes do not check
+or update the archive. Unknown video metadata, non-string/non-integer IDs, music, stereoscopic
+and generated/hybrid video outputs also fall back to normal downloading. So does
+<code>--skip-subtitle-errors</code>, which can publish incomplete output. <code>--include-sample</code> still records
+the complete output, not the sample.</p>
+<p>With <code>--max-downloads N</code>, a run downloads the next N titles that have no receipt. A title
+that the archive skips does not count. A mode above that does not update the archive writes no
+receipt, so each run downloads the same first N titles again.</p>
+<p>This is a completion log, not a media inventory: deleting or moving an output does not remove
+its receipt. It does not compare audio or subtitle choices or inspect existing files. Use
+<code>--force</code> when an archived variant needs to be downloaded again. It does not import job history,
+and history trimming or deletion does not affect it. Clearing the cache removes these receipts.
+Concurrent writers lock only local archive I/O; simultaneous downloads may both proceed.</p>
+<p>API jobs use separate files named <code>api-&lt;SHA-256 of caller key&gt;.jsonl</code> in the same directory.
+They never consult the CLI archive or another caller's archive. Enable this with the request's
+<code>skip_existing: true</code>, a <code>serve.skip_existing</code> default, or a <code>services.&lt;TAG&gt;.dl.skip_existing</code>
+default. API callers cannot choose a scope or archive path. An ownerless internal job does not
+use the archive. Remote service selection uses the local job's completion archive, not a remote
+server's library. Skipped receipts are reported as <code>already_present</code> and complete successfully;
+this does not change the separate missing-track <code>skipped_titles</code> behaviour.</p>
 <h2 id="continue_downloads"><code>continue_downloads</code><a class="headerlink" href="#continue_downloads" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>bool</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>false</code></li>
 </ul>
-<p>Keep a failed download's completed segment files so the next attempt resumes from where it
+<p>Keep a failed download's completed segment files so the next download resumes from where it
 stopped instead of restarting from byte zero.</p>
-<p>Only whole, fully downloaded segments are reused; partially written segments are always
-discarded, and no partial-byte (<code>Range</code>) resume across runs takes place. Reuse also
-requires proof that the remote content is unchanged: the manifest URL, segment count, and
-byte ranges must all match the previous run, otherwise the download silently restarts
-clean.</p>
+<p>unshackle keeps the segments of a failed track in a <code>resume</code> directory inside the temp
+directory, and the next download of the same track takes them back from there. It removes a
+kept entry after 7 days, and <code>unshackle env clear temp</code> removes them all. A process that is
+killed, and a job that the REST API cancels, keep their completed segments too. The next run
+moves them into the <code>resume</code> directory, and the next download of the track takes them from
+there. A merge during the download records its progress only when the download fails, so after
+a kill the next download keeps only the segments that the merge had not appended yet.</p>
+<p>unshackle reuses only whole, fully downloaded segments. It always discards partially written
+segments, and no partial-byte (<code>Range</code>) resume across runs takes place. Reuse is possible only
+with proof that the segmentation did not change. The manifest URL, segment count, and byte
+ranges must all match the previous download, or the download silently restarts clean.</p>
 <div class="admonition note">
 <p class="admonition-title">What can and cannot resume</p>
 <ul>
 <li>Segmented DASH, ISM, and HLS tracks resume.</li>
 <li>Single-file (non-segmented) downloads and DASH tracks collapsed to a single ranged
-  download never produce segment files, so this option does not apply to them (the
+  download never make segment files, so this option does not apply to them (the
   downloader has its own in-flight partial-file handling for those).</li>
-<li>HLS resumes Widevine/PlayReady and unencrypted content only; AES-128 content always
-  restarts. An HLS failure during the post-download merge step also restarts.</li>
+<li>HLS resumes Widevine/PlayReady titles, unencrypted titles, titles of a DRM plugin
+  that decrypts each segment, and SAMPLE-AES titles that
+  <a href="../drm/#decrypt_segments"><code>decrypt_segments</code></a> decrypts. An AES-128 title always restarts. An HLS failure after the post-download merge step starts to join or decrypt
+  segments also restarts, and so does a failure of a multi-period DASH WebVTT subtitle
+  during its merge step. A failure before that point, such as a failed init segment
+  fetch, keeps the downloaded segments.</li>
+<li>A track downloaded with <a href="#merge_segments"><code>merge_segments</code></a> or
+  <a href="../drm/#decrypt_segments"><code>decrypt_segments</code></a> resumes too. A merge during the download
+  keeps its output file up to the last segment it appended, and the next download cuts the
+  file back to that point and appends from there. A segment that
+  <a href="../drm/#decrypt_segments"><code>decrypt_segments</code></a> or a DRM plugin decrypted stays decrypted. The next
+  download reuses it only with the same content key, and downloads it again when the
+  content key changed.</li>
+<li>A multi-period DASH track whose periods restart their timeline does not resume with
+  <code>merge_segments</code>: the merge moves the decode times of each period, and the next
+  download cannot continue that from the middle.</li>
+<li>A service that puts a session token in the path of its segment URLs, or in the URL
+  of an HLS variant playlist, gives the track new URLs on each run. Its downloads always
+  restart.</li>
 </ul>
 </div>
 <p>For a one-off resume without changing config, pass <code>dl --continue-downloads</code> on the
 command line (the flag can only enable resume, never disable it).</p>
-<div class="language-yaml highlight"><span class="filename">Resume failed downloads</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">continue_downloads</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<div class="language-yaml highlight"><span class="filename">Resume failed downloads</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">continue_downloads</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span></code></pre></div>
+<h2 id="merge_segments"><code>merge_segments</code><a class="headerlink" href="#merge_segments" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Type:</strong> <code>bool</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>false</code></li>
+</ul>
+<p>Appends each segment to the output file as soon as it and every segment before it have
+arrived, instead of joining all the segment files after the last one lands. The join runs
+during the download, so the "Merging" step after the last segment goes away. The output file
+is the same either way.</p>
+<p>Segments arrive out of order because the workers run in parallel. unshackle keeps a cursor on
+the next segment it needs and appends every segment that is ready in order, then deletes the
+segment file. With <a href="../drm/#decrypt_segments"><code>decrypt_segments</code></a> also on, each segment is
+appended after its decryption completes, never before.</p>
+<p>This option is off by default. In a measurement of a 3 GiB track in
+1500 segments with 16 workers, on an SSD and a loopback server, the merge during the download took
+0.9 s more than the merge after it on Linux and 1.1 s less on Windows. With each connection limited
+to 8 MiB/s, it took 2.2 s less on Linux and 8.0 s less on Windows. On a hard disk, the append to one
+file while the workers write many segment files can make the head seek. If a download gets slower
+with the option on, turn it off.</p>
+<p>This applies to video and audio tracks from DASH, ISM, and HLS. An HLS track qualifies
+only when every segment shares one init segment and one <code>EXT-X-KEY</code>, with no
+<code>EXT-X-DISCONTINUITY</code>, and the DRM is Widevine, PlayReady, or none. A track of a DRM plugin that
+decrypts each segment needs no init segment and no <code>EXT-X-KEY</code>, only no <code>EXT-X-DISCONTINUITY</code>.
+AES-128 tracks, tracks with content key rotation or discontinuities, and subtitle tracks keep the
+merge after the download.</p>
+<p>With <a href="#continue_downloads"><code>continue_downloads</code></a> on, a failed track keeps its output file and
+the number of segments in it, and the next download continues from there.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">merge_segments</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </span></code></pre></div>
 <h2 id="subtitle"><code>subtitle</code><a class="headerlink" href="#subtitle" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>dict</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>{}</code></li>
 </ul>
-<p>Subtitle handling: SDH stripping, format conversion, and whether subtitles are muxed in or
-written as sidecar files. See <a href="../../../guide/subtitles/">Subtitles</a> for the full guide.</p>
+<p>Subtitle handling: SDH stripping, format conversion, and whether unshackle muxes the subtitles
+in or writes them as sidecar files. See <a href="../../../guide/subtitles/">Subtitles</a> for the full guide.</p>
 <table>
 <thead>
 <tr>
@@ -2370,33 +2824,33 @@ written as sidecar files. See <a href="../../../guide/subtitles/">Subtitles</a> 
 <tbody>
 <tr>
 <td><code>strip_sdh</code></td>
-<td>bool</td>
+<td>bool or str</td>
 <td><code>true</code></td>
-<td>Strip SDH/CC cues (hearing-impaired annotations) into a clean track.</td>
+<td><code>true</code> adds a stripped copy of an SDH or CC track when its language has no plain track, and keeps the SDH or CC track too. <code>replace</code> removes the SDH and CC tracks of a language that has a plain track, and turns one SDH or CC track into a stripped plain track for a language that has none. Forced tracks stay. <code>false</code> makes no stripped copy. A different value, <code>null</code> included, gives a warning and acts as <code>true</code>. Read <a href="../../../guide/subtitles/#automatic-sdh-stripping">Automatic SDH stripping</a>.</td>
 </tr>
 <tr>
 <td><code>sdh_method</code></td>
 <td>str</td>
 <td><code>"auto"</code></td>
-<td>SDH-stripping backend to use.</td>
+<td>The engine that strips SDH cues: <code>auto</code>, <code>subby</code>, <code>subtitleedit</code> or <code>filter-subs</code>. See <a href="#sdh-engines">SDH engines</a>.</td>
 </tr>
 <tr>
 <td><code>preserve_formatting</code></td>
 <td>bool</td>
 <td><code>true</code></td>
-<td>Keep styling/positioning when converting or stripping.</td>
+<td>Pass WebVTT cue text through as written. <code>false</code> re-encodes it through pycaption, which merges identical cues but flattens styling. unshackle removes WebVTT-only cue markup either way.</td>
 </tr>
 <tr>
 <td><code>convert_before_strip</code></td>
 <td>bool</td>
 <td><code>true</code></td>
-<td>Convert to the working format before stripping SDH.</td>
+<td>Convert a subtitle that is not SRT to SRT before <code>subby</code> (under <code>sdh_method: auto</code> or <code>subby</code>) or <code>filter-subs</code> strips SDH cues, also when <code>filter-subs</code> runs as the fallback of another engine. With <code>false</code>, a subtitle that is not SRT stays as it is.</td>
 </tr>
 <tr>
 <td><code>conversion_method</code></td>
 <td>str</td>
 <td><code>"auto"</code></td>
-<td>Subtitle conversion backend.</td>
+<td>The first conversion backend to try: <code>auto</code>, <code>subtitleedit</code>, <code>subby</code>, <code>pysubs2</code> or <code>pycaption</code>. <code>auto</code> ranks the backends for each conversion. A named backend goes first, and unshackle uses the others only when it cannot convert the pair. See <a href="#conversion-backends">Conversion backends</a>.</td>
 </tr>
 <tr>
 <td><code>output_mode</code></td>
@@ -2414,7 +2868,7 @@ written as sidecar files. See <a href="../../../guide/subtitles/">Subtitles</a> 
 <td><code>type_priority</code></td>
 <td>list</td>
 <td><em>(unset)</em></td>
-<td>Ordered ranking of subtitle types (<code>forced</code>, <code>normal</code>, <code>sdh</code>; CC counts as SDH). Types you leave out fall to the end.</td>
+<td>Ordered ranking of subtitle types (<code>forced</code>, <code>normal</code>, <code>sdh</code>; CC counts as SDH). Types you leave out fall to the end. Unset keeps the order forced, normal, SDH.</td>
 </tr>
 <tr>
 <td><code>group_by</code></td>
@@ -2428,13 +2882,95 @@ written as sidecar files. See <a href="../../../guide/subtitles/">Subtitles</a> 
 <td><em>(unset)</em></td>
 <td>Languages to sort to the top, in the order you give. The rest keep the default order: original language first, then alphabetical. Nothing is removed.</td>
 </tr>
+<tr>
+<td><code>ass_style</code></td>
+<td>dict</td>
+<td><em>(unset)</em></td>
+<td>Style for subtitles converted to ASS, as pysubs2 or ASS style fields (<code>fontname</code>, <code>fontsize</code>, <code>primarycolor</code> or <code>PrimaryColour</code>, ...) for a 1080-line picture. Makes ASS the output format when <code>sub_format</code> is unset. See <a href="../../../guide/subtitles/#custom-font-and-style">Custom font and style</a>.</td>
+</tr>
+<tr>
+<td><code>dedupe_codecs</code></td>
+<td>list</td>
+<td><em>(unset)</em></td>
+<td>Subtitle codecs in order of preference, by value or name, for example <code>[VTT, STPP, WVTT]</code>. When tracks of the same language, forced/SDH/CC type and name come in several listed codecs, unshackle drops the ones in a later codec. It always keeps codecs you leave out. Unset keeps every track.</td>
+</tr>
 </tbody>
 </table>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">subtitle</span><span class="p">:</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">strip_sdh</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="nt">output_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sidecar</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">  </span><span class="nt">sidecar_format</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">srt</span>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">subtitle</span><span class="p">:</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span><span class="nt">strip_sdh</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">  </span><span class="nt">output_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sidecar</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">  </span><span class="nt">sidecar_format</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">srt</span>
 </span></code></pre></div>
+<h3 id="sdh-engines">SDH engines<a class="headerlink" href="#sdh-engines" title="Permanent link">&para;</a></h3>
+<p>Every engine removes bracketed sound effects (<code>[MUSIC PLAYING]</code>, <code>(door creaks)</code>), speaker
+labels (<code>MAN:</code>) and font tags, and keeps plain dialogue and inline <code>&lt;i&gt;</code> styling. They differ
+on music and lyric lines. unshackle compares the value case-sensitively, and an unknown value
+gives <code>filter-subs</code>.</p>
+<table>
+<thead>
+<tr>
+<th><code>sdh_method</code></th>
+<th>Engine that runs</th>
+<th>Lyric lines (<code>♪ ... ♪</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>auto</code></td>
+<td><code>subby</code> for an SRT track. For any other format, SubtitleEdit when you install it and <code>conversion_method</code> is <code>auto</code> or <code>subtitleedit</code>. Otherwise unshackle converts the track to SRT and strips it with <code>subby</code>. <code>filter-subs</code> runs only when <code>subby</code> fails.</td>
+<td>Kept, unless the fallback reaches <code>filter-subs</code>.</td>
+</tr>
+<tr>
+<td><code>subby</code></td>
+<td><code>subby</code>. unshackle converts a track that is not SRT to SRT first. <code>filter-subs</code> runs only when <code>subby</code> fails on such a track.</td>
+<td>Kept, unless the fallback reaches <code>filter-subs</code>.</td>
+</tr>
+<tr>
+<td><code>subtitleedit</code></td>
+<td>SubtitleEdit when you install it, otherwise <code>filter-subs</code>.</td>
+<td>Kept with SubtitleEdit, removed without it.</td>
+</tr>
+<tr>
+<td><code>filter-subs</code></td>
+<td><code>filter-subs</code> always.</td>
+<td>Removed.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="conversion-backends">Conversion backends<a class="headerlink" href="#conversion-backends" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th><code>conversion_method</code></th>
+<th>Best at</th>
+<th>Requires</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>subtitleedit</code></td>
+<td>Highest fidelity; keeps positioning and italics</td>
+<td>SubtitleEdit installed</td>
+</tr>
+<tr>
+<td><code>subby</code></td>
+<td>SRT output with clean-up</td>
+<td>-</td>
+</tr>
+<tr>
+<td><code>pysubs2</code></td>
+<td>Best fidelity for styled SSA/ASS</td>
+<td>- (pure Python, always available)</td>
+</tr>
+<tr>
+<td><code>pycaption</code></td>
+<td>TTML input; elsewhere a last-resort fallback that flattens styling</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<p>What each backend keeps of the styling is in
+<a href="../../../guide/subtitles/#what-each-backend-preserves">What each backend preserves</a>.</p>
 <div class="admonition note">
 <p class="admonition-title"><code>group_by</code> track order</p>
 <table>
@@ -2460,9 +2996,9 @@ controls the order inside each language.</p>
 </div>
 <div class="admonition note">
 <p class="admonition-title"><code>language_priority</code> sorts languages, it does not select them</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">subtitle</span><span class="p">:</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">group_by</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">language</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span><span class="nt">language_priority</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">en</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">es</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">fr</span><span class="p p-Indicator">]</span>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">subtitle</span><span class="p">:</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span><span class="nt">group_by</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">language</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">  </span><span class="nt">language_priority</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">en</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">es</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">fr</span><span class="p p-Indicator">]</span>
 </span></code></pre></div>
 <table>
 <thead>
@@ -2482,27 +3018,32 @@ controls the order inside each language.</p>
 </tr>
 </tbody>
 </table>
-<p>Nothing is removed, unlike <code>-sl</code>, which drops every subtitle language it does not name.</p>
-<p>Use <code>orig</code> in the list for the title's original language. A base tag also covers its
-regional forms, so <code>en</code> sorts <code>en-US</code> and <code>en-GB</code>, but <code>zh</code> does <strong>not</strong> cover
-<code>zh-Hant</code>, which you must name. The sort ignores entries that match no track, and it
-ignores entries that are not valid language tags.</p>
-<p><code>--exact-lang</code> applies here too: with it, <code>en</code> sorts only <code>en</code>, and <code>en-US</code> falls to
-the alphabetical tail with the rest. Name each tag you want when you use that flag.</p>
+<p>unshackle removes nothing, unlike <code>-sl</code>, which drops every subtitle language it does not name.</p>
+<p>Use <code>orig</code> in the list for the title's original language. A base tag puts the variant it
+means first and its other regional forms after it, so <code>en</code> sorts <code>en-US</code> and then
+<code>en-GB</code>, but <code>zh</code> does <strong>not</strong> cover <code>zh-Hant</code>, which you must name. A tag with a region sorts only that variant, so
+<code>[en-US]</code> puts <code>en-US</code> before <code>en-GB</code>. The sort ignores entries that match no track, and
+it ignores entries that are not valid language tags.</p>
+<p><code>--exact-lang</code> applies here too: with it, <code>en</code> sorts only the variant it means, and
+<code>en-GB</code> falls to the alphabetical tail with the rest. Name each tag you want when you use
+that flag.</p>
 </div>
 <div class="admonition note">
-<p class="admonition-title"><code>type_priority</code> picks the default subtitle only with <code>muxing.default_language</code></p>
+<p class="admonition-title"><code>type_priority</code> alone does not pick the default subtitle</p>
 <p>At mux time the <code>default</code> flag goes to every forced subtitle whose language matches the
-first audio track, so a full dialogue track never becomes default on its own.
-<code>type_priority</code> alone does not change that. Name a subtitle language in
-<a href="#muxing"><code>muxing.default_language</code></a> and the first track in that language gets the flag
-instead, which is where <code>type_priority</code> decides which track that is:</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">muxing</span><span class="p">:</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span><span class="nt">default_language</span><span class="p">:</span>
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="nt">subtitle</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="nt">subtitle</span><span class="p">:</span>
-</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">  </span><span class="nt">type_priority</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">normal</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">sdh</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">forced</span><span class="p p-Indicator">]</span>
+default audio track, so a full dialogue track never becomes default on its own.
+<code>type_priority</code> changes the order of the tracks in the file. It decides the flag only
+between the tracks of one language, when you set <code>muxing.default_language.subtitle</code>. Set
+<a href="#muxing"><code>muxing.default_subtitle_type</code></a> to name the type that gets the flag:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">muxing</span><span class="p">:</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span><span class="nt">default_subtitle_type</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">normal</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">sdh</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">forced</span><span class="p p-Indicator">]</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">  </span><span class="nt">default_language</span><span class="p">:</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="nt">subtitle</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 </span></code></pre></div>
+<p>Here the flag goes to the full English track, then to the English SDH track when the
+title has no full one, then to the forced one. Without <code>default_language.subtitle</code>, the
+first track of the type in file order gets the flag, in any language. A forced track is
+the exception: it gets the flag only in the language of the default audio track.</p>
 </div>
 <h2 id="audio"><code>audio</code><a class="headerlink" href="#audio" title="Permanent link">&para;</a></h2>
 <ul>
@@ -2511,13 +3052,13 @@ instead, which is where <code>type_priority</code> decides which track that is:<
 <p>Audio handling options. The most notable sub-key is <strong><code>codec_priority</code></strong>, an ordered list of
 audio codecs used to break ties in track selection. <strong><code>language_priority</code></strong> is an ordered list
 of languages that sort to the top of the audio tracks.</p>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">audio</span><span class="p">:</span>
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span><span class="nt">codec_priority</span><span class="p">:</span>
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EAC3</span>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">AC3</span>
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">  </span><span class="nt">language_priority</span><span class="p">:</span>
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orig</span>
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nt">audio</span><span class="p">:</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span><span class="nt">codec_priority</span><span class="p">:</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EAC3</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">AC3</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="w">  </span><span class="nt">language_priority</span><span class="p">:</span>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">orig</span>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 </span></code></pre></div>
 <div class="admonition note">
 <p class="admonition-title"><code>codec_priority</code> is a soft priority: nothing is dropped</p>
@@ -2553,7 +3094,13 @@ bitrate alone, with those same Atmos/descriptive rules still applied.</p>
 <td><code>default_language</code></td>
 <td>dict</td>
 <td><code>{}</code></td>
-<td>Force which language is flagged <em>default</em> per track type, e.g. <code>{audio: en, subtitle: en}</code>.</td>
+<td>Force which language is flagged <em>default</em> per track type (<code>video</code>, <code>audio</code>, <code>subtitle</code>), e.g. <code>{audio: en, subtitle: en}</code>. A tag with a region, such as <code>en-US</code>, matches only that variant.</td>
+</tr>
+<tr>
+<td><code>default_subtitle_type</code></td>
+<td>str or list</td>
+<td>unset</td>
+<td>The subtitle types that can take the <em>default</em> flag, in order: <code>forced</code>, <code>normal</code>, <code>sdh</code> (CC counts as SDH, and <code>cc</code> is the same as <code>sdh</code>). The first subtitle track of the first type that the title has gets the flag. With <code>default_language.subtitle</code>, only the tracks in that language count. unshackle ignores a different word with a warning. <code>normal</code> is the value for players that read the forced flag. Read <a href="../../../guide/output-and-naming/#muxing-options">Muxing</a>.</td>
 </tr>
 <tr>
 <td><code>merge_audio</code></td>
@@ -2567,21 +3114,42 @@ bitrate alone, with those same Atmos/descriptive rules still applied.</p>
 <td><code>false</code></td>
 <td>Merge video tracks that share height, range, and codec into one file, so only language varies inside a file. <code>--merge-video</code> on the CLI flips this on.</td>
 </tr>
+<tr>
+<td><code>track_names</code></td>
+<td>str</td>
+<td><code>english</code></td>
+<td>The language of the name unshackle gives a track that the service left unnamed: <code>english</code> (<code>Chinese (Traditional)</code>), <code>native</code>, the name in the language itself (<code>中文（繁體）</code>), or <code>none</code>, which leaves the track unnamed. Read <a href="../../../guide/output-and-naming/#track-names-and-language-tags">Track names and language tags</a>.</td>
+</tr>
+<tr>
+<td><code>original_label</code></td>
+<td>str</td>
+<td>unset</td>
+<td>Text that unshackle adds after the name of an audio or subtitle track in the title's original language, such as <code>[Original]</code>. Read <a href="../../../guide/output-and-naming/#track-names-and-language-tags">Track names and language tags</a>.</td>
+</tr>
+<tr>
+<td><code>concurrency</code></td>
+<td>int</td>
+<td><code>4</code></td>
+<td>How many mkvmerge processes run at the same time when a title muxes more than one output file (one per video variant or audio codec). Each process uses one CPU core, so this shortens the mux step on an SSD. Set it to <code>1</code> on a hard disk, where parallel writes are slower.</td>
+</tr>
 </tbody>
 </table>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">muxing</span><span class="p">:</span>
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span><span class="nt">set_title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">  </span><span class="nt">default_language</span><span class="p">:</span>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">    </span><span class="nt">subtitle</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nt">muxing</span><span class="p">:</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">  </span><span class="nt">set_title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">  </span><span class="nt">concurrency</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">4</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">  </span><span class="nt">default_language</span><span class="p">:</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">    </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">    </span><span class="nt">subtitle</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">  </span><span class="nt">default_subtitle_type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">normal</span>
 </span></code></pre></div>
 <h2 id="language_tags"><code>language_tags</code><a class="headerlink" href="#language_tags" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>dict</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>{}</code></li>
 </ul>
 <p>Language-tag remapping and the rule engine behind the <code>{lang_tag}</code> filename variable. When a
-<code>rules</code> list is present, each rule is evaluated in order and the first match's <code>tag</code> is used.
-A rule may test:</p>
+<code>rules</code> list is present, unshackle evaluates each rule in order and uses the first match's
+<code>tag</code>. Every condition of a rule must match. When no rule matches, <code>{lang_tag}</code> is empty. A
+rule can examine:</p>
 <table>
 <thead>
 <tr>
@@ -2592,7 +3160,11 @@ A rule may test:</p>
 <tbody>
 <tr>
 <td><code>audio</code></td>
-<td>Matches against the audio track languages.</td>
+<td>At least one audio language matches.</td>
+</tr>
+<tr>
+<td><code>audio_contain_all</code></td>
+<td>Every listed language must be present in the audio.</td>
 </tr>
 <tr>
 <td><code>subs_contain</code></td>
@@ -2600,16 +3172,58 @@ A rule may test:</p>
 </tr>
 <tr>
 <td><code>subs_contain_all</code></td>
-<td>Every listed language must be present (scalar or list).</td>
+<td>Every listed language must be present in the subtitles.</td>
+</tr>
+<tr>
+<td><code>dual</code> / <code>multi</code> / <code>dubbed</code></td>
+<td><code>true</code> matches when that filename variable is set, <code>false</code> when it is not.</td>
 </tr>
 </tbody>
 </table>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nt">language_tags</span><span class="p">:</span>
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span><span class="nt">rules</span><span class="p">:</span>
-</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">ja</span><span class="p p-Indicator">]</span>
-</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">      </span><span class="nt">subs_contain</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">en</span><span class="p p-Indicator">]</span>
-</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"SUBBED"</span>
+<p>Each language condition takes one language tag or a list of them. A list matches when <strong>any</strong>
+entry matches, except <code>audio_contain_all</code> and <code>subs_contain_all</code>, which need them all. An empty
+list never matches. An entry that is not a valid language tag (for example <code>japanese</code>) never
+matches. A tag with a region matches only that variant, so <code>audio: es-419</code> does not match
+<code>es-ES</code> audio. <code>dual</code>, <code>multi</code> and <code>dubbed</code> take a bare <code>true</code> or <code>false</code>, not a quoted string.
+unshackle skips a rule with a condition name it does not know, or with any other value in a
+boolean condition. It logs a warning in each of these cases and tries the next rule.</p>
+<p><code>dual</code>, <code>multi</code> and <code>dubbed</code> carry the same meaning as the
+<a href="#dual_multi_mode">filename variables of those names</a>. Pair one with a language to name a
+release yourself, in place of the fixed <code>DUAL</code>, <code>MULTi</code> and <code>DUBBED</code> text. A rule that names
+<code>dubbed: true</code> and a language tags a localised dub without tagging a native release the same way.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="nt">language_tags</span><span class="p">:</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span><span class="nt">rules</span><span class="p">:</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">ja</span><span class="p p-Indicator">]</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">      </span><span class="nt">subs_contain</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">en</span><span class="p p-Indicator">]</span>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"SUBBED"</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">th</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">      </span><span class="nt">dubbed</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"THAIDUB"</span>
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">th</span>
+</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">      </span><span class="nt">dual</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-11-11"><a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"THAIDUAL"</span>
 </span></code></pre></div>
+<p>unshackle examines the rules in order, so put a rule that needs more languages before a rule that
+needs fewer. Here, a release with both French dubs gets <code>VF2</code>, not <code>VFQ</code>:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nt">language_tags</span><span class="p">:</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">  </span><span class="nt">rules</span><span class="p">:</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio_contain_all</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">fr-FR</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">fr-CA</span><span class="p p-Indicator">]</span>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"VF2"</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">fr-CA</span>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"VFQ"</span>
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">audio</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">fr-FR</span>
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="w">      </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="s">"VFF"</span>
+</span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Give regional tags in an <code>_all</code> list</p>
+<p>A tag without a region also matches a regional track, so one <code>fr-CA</code> track satisfies both
+entries of <code>[fr, fr-CA]</code>. Use <code>[fr-FR, fr-CA]</code> to require two different tracks.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Put <code>{lang_tag}</code> where you want the name</p>
+<p>These rules fill <code>{lang_tag}</code>. To use your own name in place of the fixed text, keep
+<code>{lang_tag?}</code> in the template and leave out <code>{dual?}</code>, <code>{multi?}</code> and <code>{dubbed?}</code>.</p>
+</div>
 <h2 id="dual_multi_mode"><code>dual_multi_mode</code><a class="headerlink" href="#dual_multi_mode" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>str</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>strict</code></li>
@@ -2667,13 +3281,106 @@ A rule may test:</p>
 </div>
 </div>
 </div>
-<div class="language-yaml highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nt">dual_multi_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">strict</span>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nt">dual_multi_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">strict</span>
 </span></code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Dialects count as one language</p>
 <p>Regional variants of the same base language (e.g. <code>en-US</code> and <code>en-GB</code>) collapse to a single
-language in both modes, so they never trigger <code>{dual}</code> on their own.</p>
+language in both modes, so they never trigger <code>{dual}</code> on their own. An individual language
+counts as its macrolanguage: <code>cmn</code> and <code>zh</code> are one language, and so are <code>arb</code> and <code>ar</code>.
+Norwegian <code>nb</code> (Bokmål) and <code>nn</code> (Nynorsk) count as <code>no</code>.
+Cantonese (<code>yue</code>) stays separate, so <code>cmn</code> and <code>yue</code> audio give <code>{dual}</code>.</p>
 </div>
+<h2 id="hdr10plus_probe"><code>hdr10plus_probe</code><a class="headerlink" href="#hdr10plus_probe" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Type:</strong> <code>bool</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>true</code></li>
+</ul>
+<p>Find the HDR10+ tracks that a service labels as HDR10. Before unshackle lists or selects tracks, it
+reads the first fragment of HEVC and VVC (H.266) HDR10 tracks from DASH, HLS (fMP4 and MPEG-TS) and one-file
+sources. A track
+whose first frame carries HDR10+ (SMPTE ST 2094-40) metadata becomes <code>HDR10P</code>. Then <code>-r HDR10P</code>,
+<code>--list</code> and <a href="../../../guide/downloading/#dolby-vision-without-a-dv-track"><code>--generate-dv</code></a> use it.</p>
+<p>unshackle also probes HEVC Dolby Vision tracks. A DV track that carries HDR10+ keeps its <code>DV</code>
+range, so <code>-r DV</code> selects it, and <code>--list</code> shows it as <code>DV+HDR10P</code>. <code>-r HYBRID</code> uses it as the
+<a href="../../../guide/downloading/#colour-range">hybrid</a> of its resolution, with no base track. The
+HDR10 tracks and the DV tracks of a title are sampled as two separate sets.</p>
+<p>When two HDR10 tracks have the same resolution, they can be an HDR10 encode and an HDR10+ encode
+side by side, so unshackle probes every track. When each track has its own resolution, unshackle
+probes the two highest and the two lowest bitrates first:</p>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All four carry HDR10+</td>
+<td>Every HDR10 track of the title becomes <code>HDR10P</code>.</td>
+</tr>
+<tr>
+<td>Some carry HDR10+</td>
+<td>The title has HDR10 and HDR10+ encodes side by side, so unshackle probes every track.</td>
+</tr>
+<tr>
+<td>None carry HDR10+</td>
+<td>Every track stays <code>HDR10</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>The probe also finds HDR Vivid in HEVC and VVC HDR10 and HLG tracks. A track becomes <code>VIVID</code>, so
+<code>-r VIVID</code> selects it, when its first frame carries CUVA HDR Vivid metadata, or when its MPEG-TS
+program map table (PMT) has the <code>cuvv</code> registration. An HLG track never becomes <code>HDR10P</code>,
+and an HDR Vivid track with an HLG base never makes a hybrid. An audio
+track with no codec gets its codec from the PMT of an MPEG-TS first segment: the <code>AVSA</code>
+registration or <code>stream_type</code> <code>0xD5</code> gives <code>Audio Vivid</code>. In an MPEG-TS segment, the probe reads the SEI of the
+first video frame, so it also finds HDR10+ and HDR Vivid metadata in a track with no <code>cuvv</code> registration.</p>
+<p>A probe that fails, or a fragment whose metadata is encrypted, keeps the label from the service.
+unshackle does not probe ISM tracks. Each probe makes one to three small requests: the 64 KiB
+fragment, plus the playlist of an HLS track or the header of a one-file track. An HLS playlist that the service
+saved as a local file needs no request. When a server sends the whole file for a request from byte 0, unshackle
+reads only the first 64 KiB and closes the connection. The probes run in
+parallel, with no more at a time than <code>--workers</code> (or <code>dl.workers</code>) sets for a track download.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="nt">hdr10plus_probe</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span></code></pre></div>
+<p>A remote server probes its tracks before it sends them, so the setting on the server applies to
+remote sessions and to the REST API.</p>
+<h2 id="generate_dv_mode"><code>generate_dv_mode</code><a class="headerlink" href="#generate_dv_mode" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Type:</strong> <code>str</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>v29</code></li>
+</ul>
+<p>How <a href="../../../guide/downloading/#dolby-vision-without-a-dv-track"><code>--generate-dv</code></a> sets the Level 1 brightness
+values of the Dolby Vision it makes from HDR10+. All modes make one shot per HDR10+ scene and keep the
+same peak and letterbox area. They differ in the scene average, which the TV uses to tone-map.</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Scene average</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>v29</code> (default)</td>
+<td>unshackle's average from the HDR10+ brightness distribution, at least about 2.4 nits. Closest to the pixels.</td>
+</tr>
+<tr>
+<td><code>v40</code></td>
+<td>The same average, at least about 10 nits, as in studio Dolby Vision (CM v4.0). Dark scenes read brighter than <code>v29</code>.</td>
+</tr>
+<tr>
+<td><code>legacy</code></td>
+<td>The <code>dovi_tool generate --hdr10plus-json</code> average. Most scenes read brighter than the pixels.</td>
+</tr>
+</tbody>
+</table>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="nt">generate_dv_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v29</span>
+</span></code></pre></div>
+<p>Dolby Vision that unshackle measures from the decoded video uses its measured average in all modes.
+<code>v40</code> raises the lowest average to about 10 nits, and <code>legacy</code> is the same as <code>v29</code>.</p>
+<p>The setting applies on the machine that runs the hybrid step: the client for a remote session, the
+server for a REST API job.</p>
 
 
 
@@ -2728,13 +3435,13 @@ language in both modes, so they never trigger <code>{dual}</code> on their own.<
         
         
           
-          <a href="../output/" class="md-footer__link md-footer__link--next" aria-label="Next: Output &amp; Naming">
+          <a href="../output/" class="md-footer__link md-footer__link--next" aria-label="Next: Output &amp; Naming Options">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Output & Naming
+                Output & Naming Options
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -2771,10 +3478,10 @@ language in both modes, so they never trigger <code>{dual}</code> on their own.<
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

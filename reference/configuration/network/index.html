@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Movie, TV, and Music archival software — user guide and REST API reference">
+        <meta name="description" content="Movie, TV, and Music archival software. User guide and REST API reference">
       
       
       
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -54,6 +54,8 @@
     
     
       <link rel="stylesheet" href="../../../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../../../assets/extra.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -345,28 +347,6 @@
   
 
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../api/service/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  API Reference
-
-        </a>
-      </li>
-    
-  
-
-      
     </ul>
   </div>
 </nav>
@@ -598,6 +578,8 @@
   
     
     
+      
+        
       
         
       
@@ -884,6 +866,171 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../dev/rest-api/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Server
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Server
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Authentication
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guide/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Sessions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1081,7 +1228,7 @@
   <span class="md-ellipsis">
     
   
-    Output & Naming
+    Output & Naming Options
   
 
     
@@ -1220,6 +1367,111 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="proxy_providers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        basic
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#controld" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        controld
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expressvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        expressvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gluetun" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        gluetun
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nordvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        nordvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protonvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        protonvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#surfsharkvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        surfsharkvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#windscribevpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        windscribevpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hola
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -1245,7 +1497,7 @@
   <span class="md-ellipsis">
     
   
-    Key Vaults
+    Key Vault Options
   
 
     
@@ -1273,7 +1525,7 @@
   <span class="md-ellipsis">
     
   
-    Post-Download Scripts
+    Post-Scripts
   
 
     
@@ -1358,6 +1610,8 @@
   
     
     
+      
+        
       
         
       
@@ -1476,12 +1730,6 @@
     
       
         
-          
-        
-      
-        
-      
-        
       
         
       
@@ -1507,9 +1755,8 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../dev/rest-api/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -1523,14 +1770,8 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5_3">
@@ -1542,8 +1783,6 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
             
               
                 
@@ -1559,35 +1798,7 @@
   <span class="md-ellipsis">
     
   
-    Quick Start
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../dev/rest-api/authentication/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Authentication
+    REST API Quick Start
   
 
     
@@ -1664,34 +1875,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../dev/rest-api/remote-sessions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Remote Sessions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../../dev/rest-api/errors/" class="md-nav__link">
         
   
@@ -1713,9 +1896,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../dev/rest-api/remote-sessions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote Session Protocol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1727,9 +1930,10 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
@@ -1760,17 +1964,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    API Reference
+    Python API
   
 
     
@@ -1781,12 +1985,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    Python API
   
 
           </label>
@@ -1938,6 +2142,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
   </ul>
 </nav>
@@ -1996,6 +2208,111 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="proxy_providers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        basic
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#controld" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        controld
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expressvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        expressvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gluetun" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        gluetun
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nordvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        nordvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protonvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        protonvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#surfsharkvpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        surfsharkvpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#windscribevpn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        windscribevpn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hola
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -2018,12 +2335,14 @@
   
 
 
-<h1 id="network-proxy">Network &amp; proxy<a class="headerlink" href="#network-proxy" title="Permanent link">&para;</a></h1>
+<h1 id="network-proxy">Network &amp; Proxy<a class="headerlink" href="#network-proxy" title="Permanent link">&para;</a></h1>
+<p>Keys that control the HTTP client, the headers that it sends and the proxy providers. For how
+<code>--proxy</code> picks a proxy, see the <a href="../../../guide/proxies-and-vpn/">Proxies &amp; VPN guide</a>.</p>
 <h2 id="network"><code>network</code><a class="headerlink" href="#network" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>dict</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>{}</code></li>
 </ul>
-<p>TLS-fingerprinting and HTTP client settings for the rnet-based session.</p>
+<p>TLS-fingerprinting and HTTP client settings for the rnet-based HTTP session.</p>
 <table>
 <thead>
 <tr>
@@ -2062,7 +2381,7 @@
 <td><code>read_timeout</code></td>
 <td>int</td>
 <td><code>30</code></td>
-<td>Read timeout in seconds (max gap between response chunks).</td>
+<td>Read timeout in seconds (max gap between response chunks). Applies to every request of an rnet session, segment downloads included.</td>
 </tr>
 <tr>
 <td><code>timeout</code></td>
@@ -2140,24 +2459,28 @@ honours it (only when <code>network</code> is absent) but emits a <code>Deprecat
 <ul>
 <li><strong>Type:</strong> <code>dict</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>{}</code></li>
 </ul>
-<p>Default HTTP headers merged into every session unshackle creates.</p>
+<p>Default HTTP headers merged into every HTTP session unshackle makes.</p>
 <div class="language-yaml highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">headers</span><span class="p">:</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">Accept-Language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en-US,en;q=0.9</span>
 </span></code></pre></div>
 <div class="admonition warning">
 <p class="admonition-title">Don't set <code>Accept-Encoding</code> (and similar) here</p>
 <p>Compatibility headers such as <code>Accept-Encoding</code> are set by the rnet HTTP backend as part of
-its browser-impersonation profile; overriding them breaks the impersonation fingerprint.
-This block is for cross-service defaults only (for example <code>Accept-Language</code>,
-<code>User-Agent</code>); per-service headers belong in that service's own config.</p>
+its browser-impersonation profile. If you override them, you break the impersonation
+fingerprint. This block is for cross-service defaults only (for example <code>Accept-Language</code>,
+<code>User-Agent</code>). Per-service headers belong in that service's own config.</p>
 </div>
 <h2 id="proxy_providers"><code>proxy_providers</code><a class="headerlink" href="#proxy_providers" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Type:</strong> <code>dict</code> &nbsp;·&nbsp; <strong>Default:</strong> <code>{}</code></li>
 </ul>
-<p>Proxy/VPN provider configuration. Each sub-key names a provider, and its block is passed
-straight to that provider's constructor. See <a href="../../../guide/proxies-and-vpn/">Proxies &amp; VPN</a> for
-the full provider guide. Recognised providers and their exit ports:</p>
+<p>Proxy provider configuration. Each sub-key names a proxy provider, and unshackle passes its
+block to the constructor of that proxy provider, so each config key below is a constructor
+argument. Except for <code>basic</code> and <code>gluetun</code>, a config key that the proxy provider does not know
+stops it from loading. The order of the sub-keys sets the order of a bare <code>--proxy</code> query (see
+<a href="../../../guide/proxies-and-vpn/#provider-load-order">Provider load order</a>). How to set up each
+proxy provider and the queries it accepts are in <a href="../../../guide/proxies-and-vpn/">Proxies &amp; VPN</a>.
+Recognised proxy providers and their exit ports:</p>
 <table>
 <thead>
 <tr>
@@ -2170,43 +2493,49 @@ the full provider guide. Recognised providers and their exit ports:</p>
 <tbody>
 <tr>
 <td>Basic (static)</td>
-<td><code>basic</code></td>
+<td><a href="#basic"><code>basic</code></a></td>
 <td>country → URI(s)</td>
 <td>as specified</td>
 </tr>
 <tr>
+<td>Control D</td>
+<td><a href="#controld"><code>controld</code></a></td>
+<td>Write API token (profile/resolver pairs optional)</td>
+<td><code>http://127.0.0.1:{port}</code> (local forwarder)</td>
+</tr>
+<tr>
 <td>NordVPN</td>
-<td><code>nordvpn</code></td>
+<td><a href="#nordvpn"><code>nordvpn</code></a></td>
 <td><strong>service</strong> credentials (48 chars combined)</td>
 <td><code>https://...:89</code></td>
 </tr>
 <tr>
 <td>Surfshark</td>
-<td><code>surfsharkvpn</code></td>
+<td><a href="#surfsharkvpn"><code>surfsharkvpn</code></a></td>
 <td><strong>service</strong> credentials (48 chars combined)</td>
 <td><code>https://...:443</code></td>
 </tr>
 <tr>
 <td>Windscribe</td>
-<td><code>windscribevpn</code></td>
+<td><a href="#windscribevpn"><code>windscribevpn</code></a></td>
 <td>service credentials</td>
 <td><code>https://...:443</code></td>
 </tr>
 <tr>
 <td>ExpressVPN</td>
-<td><code>expressvpn</code></td>
+<td><a href="#expressvpn"><code>expressvpn</code></a></td>
 <td>device login (<code>enable: true</code>) / token cache</td>
 <td><code>https://cat:...@...:443</code></td>
 </tr>
 <tr>
 <td>ProtonVPN</td>
-<td><code>protonvpn</code></td>
+<td><a href="#protonvpn"><code>protonvpn</code></a></td>
 <td>TV login or exported cookies</td>
 <td><code>https://...:4443</code> (or <code>:443</code> Secure Core)</td>
 </tr>
 <tr>
 <td>Gluetun</td>
-<td><code>gluetun</code></td>
+<td><a href="#gluetun"><code>gluetun</code></a></td>
 <td>per-VPN keys/creds</td>
 <td><code>http://localhost:{port}</code> (local Docker)</td>
 </tr>
@@ -2228,12 +2557,400 @@ the full provider guide. Recognised providers and their exit ports:</p>
 </span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nt">username</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">&lt;service username&gt;</span>
 </span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nt">password</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">&lt;service password&gt;</span>
 </span></code></pre></div>
+<h3 id="basic"><code>basic</code><a class="headerlink" href="#basic" title="Permanent link">&para;</a></h3>
+<p>Each config key is a two-letter country code, and its value is one proxy URI or a list of
+proxy URIs. unshackle adds <code>http://</code> to a URI with no scheme. A URI with no host fails when a
+query picks it, before the download starts. See <a href="../../../guide/proxies-and-vpn/#basic-static-proxies">Basic</a>
+for the queries.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">proxy_providers</span><span class="p">:</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">basic</span><span class="p">:</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nt">us</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http://user:pass@1.2.3.4:8080</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nt">de</span><span class="p">:</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http://a.example:8080</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">socks5://b.example:1080</span>
+</span></code></pre></div>
+<h3 id="controld"><code>controld</code><a class="headerlink" href="#controld" title="Permanent link">&para;</a></h3>
+<p>Config keys of the Control D proxy provider. See
+<a href="../../../guide/proxies-and-vpn/#control-d">Control D</a> for how unshackle uses them.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>token</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>A Control D API token of type <em>Write</em>.</td>
+</tr>
+<tr>
+<td><code>profile</code></td>
+<td><code>str</code></td>
+<td>none</td>
+<td>Optional. The ID of a profile you made for unshackle. Give it together with <code>resolver</code>. Without it, unshackle creates <code>unshackle-&lt;region&gt;</code> profiles itself.</td>
+</tr>
+<tr>
+<td><code>resolver</code></td>
+<td><code>str</code></td>
+<td>none</td>
+<td>Optional. The resolver ID of an endpoint that uses <code>profile</code>, or its DoH URL <code>https://dns.controld.com/&lt;resolver&gt;</code>.</td>
+</tr>
+<tr>
+<td><code>profiles</code></td>
+<td><code>list</code></td>
+<td><code>[]</code></td>
+<td>Optional. More pairs, each a mapping with <code>profile</code> and <code>resolver</code>.</td>
+</tr>
+<tr>
+<td><code>max_profiles</code></td>
+<td><code>int</code></td>
+<td><code>4</code></td>
+<td>The most profiles unshackle uses: your pairs plus the <code>unshackle-*</code> endpoints on the account. It must be 1 or more. unshackle creates an <code>unshackle-&lt;region&gt;</code> profile and endpoint only while the total is lower.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="expressvpn"><code>expressvpn</code><a class="headerlink" href="#expressvpn" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>enable</code></td>
+<td><code>bool</code></td>
+<td><code>false</code></td>
+<td>Do the one-time interactive device login when no login session exists.</td>
+</tr>
+<tr>
+<td><code>region_map</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>A country code to a city or server preset (<code>us: ny-02</code>), used when the query names only the country. An empty value gives a smart random location.</td>
+</tr>
+<tr>
+<td><code>server_map</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>An alias to a location slug (<code>usny-newyork-2</code>) or a <code>.expressprovider.com</code> hostname.</td>
+</tr>
+<tr>
+<td><code>cache_path</code></td>
+<td><code>str</code></td>
+<td><code>{cache}/vpn/expressvpn_tokens.json</code></td>
+<td>The token cache. unshackle writes it with <code>0600</code> permissions.</td>
+</tr>
+<tr>
+<td><code>refresh_token</code>, <code>access_token</code>, <code>connection_token</code></td>
+<td><code>str</code></td>
+<td>none</td>
+<td>Tokens to use in place of the token cache.</td>
+</tr>
+<tr>
+<td><code>account_json</code></td>
+<td><code>str</code></td>
+<td>none</td>
+<td>A JSON file to read the tokens from when there is no token cache.</td>
+</tr>
+<tr>
+<td><code>timeout</code></td>
+<td><code>float</code></td>
+<td><code>10.0</code></td>
+<td>The request timeout in seconds.</td>
+</tr>
+</tbody>
+</table>
+<p><code>{cache}</code> is <a href="../directories/"><code>directories.cache</code></a>. ExpressVPN also loads with no config block
+when its token cache exists.</p>
+<h3 id="gluetun"><code>gluetun</code><a class="headerlink" href="#gluetun" title="Permanent link">&para;</a></h3>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">proxy_providers</span><span class="p">:</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">gluetun</span><span class="p">:</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nt">providers</span><span class="p">:</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">      </span><span class="nt">windscribe</span><span class="p">:</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">        </span><span class="nt">vpn_type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">wireguard</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">        </span><span class="nt">credentials</span><span class="p">:</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">          </span><span class="nt">private_key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">YOUR_WIREGUARD_PRIVATE_KEY</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">          </span><span class="nt">addresses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">YOUR_WIREGUARD_ADDRESS</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">          </span><span class="nt">preshared_key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">YOUR_PRESHARED_KEY</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">        </span><span class="nt">server_countries</span><span class="p">:</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">          </span><span class="nt">us</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">US</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w">          </span><span class="nt">uk</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">GB</span>
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">        </span><span class="nt">server_cities</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{}</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="w">        </span><span class="nt">server_hostnames</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{}</span>
+</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="w">        </span><span class="nt">extra_env</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{}</span>
+</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="w">    </span><span class="nt">base_port</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">8888</span>
+</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="w">    </span><span class="nt">auto_cleanup</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="w">    </span><span class="nt">container_prefix</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">unshackle-gluetun</span>
+</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a><span class="w">    </span><span class="nt">auth_user</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">null</span>
+</span><span id="__span-4-20"><a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a><span class="w">    </span><span class="nt">auth_password</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">null</span>
+</span><span id="__span-4-21"><a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a><span class="w">    </span><span class="nt">verify_ip</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span></code></pre></div>
+<p>Global keys:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>providers</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>One entry for each VPN provider, keyed by its name in the query (<code>gluetun:&lt;vpn-provider&gt;:&lt;region&gt;</code>).</td>
+</tr>
+<tr>
+<td><code>base_port</code></td>
+<td><code>int</code></td>
+<td><code>8888</code></td>
+<td>The first local port for a proxy. Other containers take the next free ports.</td>
+</tr>
+<tr>
+<td><code>auto_cleanup</code></td>
+<td><code>bool</code></td>
+<td><code>true</code></td>
+<td>Remove the containers on exit. With <code>false</code>, unshackle only stops them.</td>
+</tr>
+<tr>
+<td><code>container_prefix</code></td>
+<td><code>str</code></td>
+<td><code>unshackle-gluetun</code></td>
+<td>The prefix of the Docker container names.</td>
+</tr>
+<tr>
+<td><code>auth_user</code>, <code>auth_password</code></td>
+<td><code>str</code></td>
+<td><code>null</code></td>
+<td>HTTP proxy credentials. When set, the local proxy asks for them, and the proxy URI holds them.</td>
+</tr>
+<tr>
+<td><code>verify_ip</code></td>
+<td><code>bool</code></td>
+<td><code>true</code></td>
+<td>After the connection, check the exit IP and its country.</td>
+</tr>
+</tbody>
+</table>
+<p>Keys of each entry under <code>providers</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vpn_type</code></td>
+<td><code>str</code></td>
+<td><code>wireguard</code></td>
+<td><code>wireguard</code> or <code>openvpn</code>.</td>
+</tr>
+<tr>
+<td><code>credentials</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>The secrets of the tunnel; see the rules below.</td>
+</tr>
+<tr>
+<td><code>server_countries</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>Your region alias (<code>us</code>) to Gluetun's country value (<code>US</code>).</td>
+</tr>
+<tr>
+<td><code>server_cities</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>An alias to a Gluetun city.</td>
+</tr>
+<tr>
+<td><code>server_hostnames</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>An alias to one server hostname.</td>
+</tr>
+<tr>
+<td><code>extra_env</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>Environment variables that go into the container last, for a Gluetun setting that the keys above do not cover.</td>
+</tr>
+</tbody>
+</table>
+<p>Credentials that each <code>vpn_type</code> needs (unshackle checks them when it loads):</p>
+<ul>
+<li><strong><code>wireguard</code>:</strong> <code>private_key</code> always. <code>surfshark</code>, <code>mullvad</code> and <code>ivpn</code> also need
+  <code>addresses</code>. <code>windscribe</code> needs <code>addresses</code> and <code>preshared_key</code>; <code>preshared_key</code> can be an
+  empty string, but the config key must be there. NordVPN and Proton VPN need only <code>private_key</code>.</li>
+<li><strong><code>openvpn</code>:</strong> <code>username</code> and <code>password</code>.</li>
+</ul>
+<h3 id="nordvpn"><code>nordvpn</code><a class="headerlink" href="#nordvpn" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>username</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>The NordVPN <em>Service Credentials</em> username.</td>
+</tr>
+<tr>
+<td><code>password</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>The <em>Service Credentials</em> password.</td>
+</tr>
+<tr>
+<td><code>server_map</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>A region (<code>us</code>) or <code>code:city</code> (<code>us:seattle</code>) to a NordVPN server ID, or to an <code>@</code> selector (see <a href="../../../guide/proxies-and-vpn/#choose-a-server-network">Choose a server network</a>).</td>
+</tr>
+</tbody>
+</table>
+<p>The username and the password together must be 48 letters and digits, and the username must not
+contain <code>@</code>. Login credentials fail this check.</p>
+<h3 id="protonvpn"><code>protonvpn</code><a class="headerlink" href="#protonvpn" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>enable</code></td>
+<td><code>bool</code></td>
+<td><code>false</code></td>
+<td>Do the one-time interactive TV login when no login session exists.</td>
+</tr>
+<tr>
+<td><code>server_map</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>An alias to a server query.</td>
+</tr>
+<tr>
+<td><code>cookie_path</code></td>
+<td><code>str</code></td>
+<td><code>{cookies}/vpn/protonvpn.txt</code></td>
+<td>The exported <code>account.proton.me</code> cookies.</td>
+</tr>
+<tr>
+<td><code>cache_path</code></td>
+<td><code>str</code></td>
+<td><code>{cache}/vpn/protonvpn.json</code></td>
+<td>The TV login cache. unshackle writes it with <code>0600</code> permissions.</td>
+</tr>
+<tr>
+<td><code>timeout</code></td>
+<td><code>float</code></td>
+<td><code>10.0</code></td>
+<td>The request timeout in seconds.</td>
+</tr>
+</tbody>
+</table>
+<p><code>{cookies}</code> and <code>{cache}</code> are <a href="../directories/"><code>directories.cookies</code></a> and
+<code>directories.cache</code>. unshackle also finds the cookie file as <code>proton.txt</code>, and in a <code>vpns</code>
+folder. Proton VPN also loads with no config block when the cookie file exists. A TV login cache
+alone does not load it, so keep the <code>protonvpn</code> block for a TV login.</p>
+<h3 id="surfsharkvpn"><code>surfsharkvpn</code><a class="headerlink" href="#surfsharkvpn" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>username</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>The Surfshark <em>Service Credentials</em> username.</td>
+</tr>
+<tr>
+<td><code>password</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>The <em>Service Credentials</em> password.</td>
+</tr>
+<tr>
+<td><code>server_map</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>A region (<code>us</code>) or <code>code:city</code> (<code>us:seattle</code>) to a Surfshark server name (<code>us-dal</code>, or the full hostname <code>us-dal.prod.surfshark.com</code>), or to an <code>@</code> selector. unshackle ignores a numeric or empty value with a warning. A city query uses only its <code>code:city</code> entry, never the country entry.</td>
+</tr>
+</tbody>
+</table>
+<p>The username and the password must pass the same 48-character check as <code>nordvpn</code>.</p>
+<h3 id="windscribevpn"><code>windscribevpn</code><a class="headerlink" href="#windscribevpn" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>username</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>The username of the Windscribe proxy <em>Service Credentials</em>.</td>
+</tr>
+<tr>
+<td><code>password</code></td>
+<td><code>str</code></td>
+<td>required</td>
+<td>The password of the proxy <em>Service Credentials</em>.</td>
+</tr>
+<tr>
+<td><code>server_map</code></td>
+<td><code>dict</code></td>
+<td><code>{}</code></td>
+<td>A region (<code>us</code>) or <code>region:city</code> (<code>us:seattle</code>) to a hostname, or to an <code>@</code> selector.</td>
+</tr>
+</tbody>
+</table>
+<p>There is no 48-character check.</p>
+<h3 id="hola">Hola<a class="headerlink" href="#hola" title="Permanent link">&para;</a></h3>
+<p>Hola has no config key. It loads when unshackle finds the <code>hola-proxy</code> binary, in its binaries folders or on your <code>PATH</code>.</p>
 <div class="admonition note">
 <p class="admonition-title">Provider loading differs between CLI and REST server</p>
-<p>The <code>dl</code> CLI loads all providers, including <code>windscribevpn</code> and <code>gluetun</code>. The REST API /
-remote-client path uses a separate resolver that does <strong>not</strong> load <code>windscribevpn</code> or
-<code>gluetun</code>. ExpressVPN and ProtonVPN also auto-load when their cached session exists, and Hola
-auto-loads whenever the <code>hola-proxy</code> binary is present.</p>
+<p>The <code>dl</code> and <code>search</code> commands load all providers, including <code>gluetun</code>. A server (REST API
+requests, download jobs and remote sessions) and the remote client do <strong>not</strong> load <code>gluetun</code>,
+because it starts a local Docker container. ExpressVPN, Proton VPN and Hola can also load with no config block
+(see <a href="#expressvpn"><code>expressvpn</code></a>, <a href="#protonvpn"><code>protonvpn</code></a> and <a href="#hola">Hola</a>).</p>
 </div>
 
 
@@ -2289,13 +3006,13 @@ auto-loads whenever the <code>hola-proxy</code> binary is present.</p>
         
         
           
-          <a href="../vaults/" class="md-footer__link md-footer__link--next" aria-label="Next: Key Vaults">
+          <a href="../vaults/" class="md-footer__link md-footer__link--next" aria-label="Next: Key Vault Options">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Key Vaults
+                Key Vault Options
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -2332,10 +3049,10 @@ auto-loads whenever the <code>hola-proxy</code> binary is present.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tabs", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
