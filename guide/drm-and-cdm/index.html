@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../assets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -580,6 +580,8 @@
   
     
     
+      
+        
       
         
       
@@ -1219,6 +1221,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../themes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../troubleshooting/" class="md-nav__link">
         
   
@@ -1275,7 +1305,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1297,14 +1327,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="">
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3256,6 +3286,9 @@ decrypts, the client over <code>--remote</code>. Without it the file becomes one
 an <code>.m4a</code> file that keeps the coder delay.</p>
 <p>The client must know this cipher as well as the server: a client without it drops the DRM entry without a
 log and saves the encrypted file.</p>
+<p>An export holds the content key of the cipher on the entry of its track, with the IV, the signature and the
+length of the header, because the cipher has no key ID for the shared <code>keys</code> pool. An import decrypts the file
+with that content key and sends no challenge. An export from an older unshackle holds no such entry.</p>
 <h2 id="widevine-and-playready-on-the-same-title">Widevine and PlayReady on the same title<a class="headerlink" href="#widevine-and-playready-on-the-same-title" title="Permanent link">&para;</a></h2>
 <p>A single manifest can advertise both Widevine and PlayReady. unshackle picks the CDM
 per track: if a track needs a system that your loaded CDM cannot supply, it
@@ -3332,6 +3365,12 @@ merged file once. The README of each plugin gives its device files, its tools an
   its <a href="#selecting-which-device-to-use-the-cdm-config"><code>cdm</code></a> entry names no device of that system.
   To use another device, name it under the plugin id in the <code>cdm</code> mapping, as you name a device
   under <code>widevine</code>.</li>
+<li><strong>Binaries:</strong> a plugin can carry a binary for each OS and CPU, as <code>bin/&lt;platform&gt;/&lt;name&gt;</code>, with the
+  SHA-256 of each binary in its <code>binaries.json</code>. The plugin gets it from
+  <code>unshackle.core.plugins.bundled_tool(__name__, "&lt;name&gt;")</code>, which gives None when there is no binary
+  for this machine. A plugin folder runs the binary in place. A zip cannot run a member, so unshackle
+  extracts it once to <code>&lt;directories.cache&gt;/&lt;plugin id&gt;/&lt;first 16 characters of the SHA-256&gt;/</code>.
+  A binary that does not match its SHA-256 does not run: unshackle logs one warning.</li>
 <li><strong><code>--remote</code>:</strong> the server and each client must load the same plugin, except a plugin that licenses through
   the service (see <strong>Service licence</strong>). When a client opens a
   remote session, it sends the id and the version of each plugin it loads. For a plugin device, it also sends
@@ -3346,7 +3385,8 @@ merged file once. The README of each plugin gives its device files, its tools an
 <p>In a remote session that the client's device licenses, the service on the server reads the
   values that the client sent, so it picks the data that the client's device can license.
   In a remote session that uses the server CDM, the server licenses a plugin DRM that licenses locally
-  with its own plugin device, under the licence cap of the API key. With <code>--cdm-only</code>, in a session
+  with its own plugin device, under the licence cap of the API key, and stores the content key in its
+  <a href="../vaults/">key vaults</a>. With <code>--cdm-only</code>, in a remote session
   that the client licenses, and for a track above the cap, the client licenses with its own plugin
   device. The plugin data can be bound to the device that the service on the server read, so a
   different client device can fail to read it.</p>
@@ -3358,11 +3398,12 @@ merged file once. The README of each plugin gives its device files, its tools an
   With <code>--cdm-only</code>, the client asks the server for no content key, so it leaves these tracks out too.
 - <strong>Key tags:</strong> a plugin can license the HLS <code>EXT-X-KEY</code> tags whose <code>KEYFORMAT</code> it names, in fMP4 tracks,
   and <code>SAMPLE-AES</code> tags in MPEG-TS and packed-audio tracks. An MPEG-TS or packed-audio track has no init
-  segment, so its content key has no key ID: unshackle keeps it for the run only, never in a key vault, the
-  run cache or an export, and decrypts the segments itself as for <a href="#sample-aes-over-hls">SAMPLE-AES over HLS</a>.
+  segment, so its content key has no key ID: unshackle never puts it in a key vault or the run cache, and
+  decrypts the segments itself as for <a href="#sample-aes-over-hls">SAMPLE-AES over HLS</a>. An export holds it (see Export).
   Over <code>--remote</code>, the server licenses a <code>SAMPLE-AES</code> tag of such a track and sends the content key and the IV of
   its licence, so a client with no plugin decrypts it. The IV of the tag goes before the IV of the licence. Another
-  method leaves the selection with one line, and in an import such a track stops with
+  method leaves the selection with one line. An import decrypts such a track with the content key and the IV
+  in its export. An import whose export does not hold them stops with
   <code>Cannot license the &lt;label&gt; DRM of track &lt;id&gt; over --remote or an import</code>.</p>
 <p>unshackle uses such a tag when it can use no AES-128, Widevine or PlayReady tag of the track, or when
   the service sets the plugin id as the <code>drm_preference</code> of the track. A plugin can also name its DRM type, for
@@ -3380,7 +3421,9 @@ merged file once. The README of each plugin gives its device files, its tools an
   segment under the init segment of an encrypted segment stops the track with one line, as for the bridge.
 - <strong>Service licence over <code>--remote</code>:</strong> the server licenses such a track in a server-CDM remote session, after
   its vaults and under the licence cap, with one licence for each pair of key tag and init segment key ID, and
-  sends only the KIDs and the content keys. The key ID of a pair is that of the <code>tenc</code> box of the init segment.
+  sends only the KIDs and the content keys. The server stores each content key in its <a href="../vaults/">key vaults</a>,
+  so the next remote session gets it from there with no licence. A content key with a stand-in KID goes to no
+  vault. The key ID of a pair is that of the <code>tenc</code> box of the init segment.
   When the <code>tenc</code> key ID is all zeros and the playlist has exactly one key tag of the plugin, the <code>pssh</code> boxes
   of the init segment name it. An init segment that names no key ID stops the track with
   <code>The init segment of track &lt;id&gt; names no Key ID for its &lt;label&gt; key tag</code>, as on the machine that runs the
@@ -3393,6 +3436,17 @@ merged file once. The README of each plugin gives its device files, its tools an
   An import without the plugin stops with <code>Unknown DRM system '&lt;id&gt;' in the export</code>. For a plugin DRM that
   licenses through the service, the export writes its KIDs only, under its DRM type (for example <code>FairPlay</code>), or
   else under <code>cenckeys</code>. An import reads it without the plugin.
+  A content key whose key ID is a stand-in, made from the URI of its key tag, goes under <code>x-unshackle</code>
+  <code>stand_in_keys</code> with the IV of its licence, the key URI and the DRM type. It does not go in the shared
+  <code>keys</code> pool, because other tools match that pool by the key ID of the media. An import reads the media
+  playlist again and gives the content key and the IV to each track with a key tag of that URI. It then decrypts
+  with no licence and no plugin. A stand-in content key that no key tag names is not used.
+- <strong>Whole-file cipher:</strong> a plugin whose cipher is AES-128-CTR over the whole file of a track can declare
+  that unshackle decrypts it as a <a href="#clearkey-over-a-whole-file-aes-ctr">whole-file cipher</a>. The service licenses
+  it once, at the licence step. The track has no key ID, so no vault and no run cache gets its content key.
+  Over <code>--remote</code> the track list carries the cipher with no content key, the server licenses it through the
+  service under the licence cap, and a client with no plugin decrypts the file. An export holds the cipher with
+  its content key, so an import needs no plugin either.
 - <strong>Decode check:</strong> FFmpeg checks the content key of a plugin DRM that a plugin device or the service
   licenses after the merge, as for a vault key. A content key that does not decode stops the track (see
   <a href="../vaults/#wrong-keys-from-a-poisoned-vault">Vaults</a>).</p>
@@ -3411,6 +3465,49 @@ licence server:</p>
 configured vaults, so future downloads can skip the licence server.
 <a href="../cli-reference/#drm-keys-decryption"><code>--vaults-only</code>, <code>--cdm-only</code> and <code>--cdm</code></a> change
 this for one <code>dl</code> run.</p>
+<p>The content-key tree under each DRM line shows where each content key came from:</p>
+<table>
+<thead>
+<tr>
+<th>Line ends with</th>
+<th>The content key came from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>from &lt;vault&gt;</code></td>
+<td>the local vault with that name, for example <code>from local SQLite</code>; over <code>--remote</code> it also wins when the server sent the same key</td>
+</tr>
+<tr>
+<td><code>from cache</code></td>
+<td>an earlier track of this run</td>
+</tr>
+<tr>
+<td><code>from CDM</code></td>
+<td>a licence from this machine's CDM</td>
+</tr>
+<tr>
+<td><code>from licence server</code></td>
+<td>a ClearKey licence</td>
+</tr>
+<tr>
+<td><code>from &lt;DRM&gt; plugin</code></td>
+<td>a licence from a <a href="#drm-plugins">DRM plugin</a></td>
+</tr>
+<tr>
+<td><code>from server CDM</code></td>
+<td>a licence from the server's CDM over <code>--remote</code> (<code>from server &lt;DRM&gt; plugin</code> for a plugin DRM)</td>
+</tr>
+<tr>
+<td><code>from server vault</code></td>
+<td>one of the server's vaults over <code>--remote</code>; the server does not tell which one</td>
+</tr>
+<tr>
+<td><code>from import</code></td>
+<td>the export file of <code>unshackle import</code></td>
+</tr>
+</tbody>
+</table>
 <p>See <a href="../vaults/">key vaults</a> for how to configure vault backends.</p>
 <h2 id="debugging-drm-issues">Debugging DRM issues<a class="headerlink" href="#debugging-drm-issues" title="Permanent link">&para;</a></h2>
 <p>A few configuration toggles help when a title will not decrypt: <code>debug</code>, <code>debug_keys</code> (logs

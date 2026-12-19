@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../../assets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -597,6 +597,8 @@
       
         
       
+        
+      
     
     
     
@@ -845,6 +847,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../guide/themes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../guide/troubleshooting/" class="md-nav__link">
         
   
@@ -898,7 +928,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -920,14 +950,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2716,7 +2746,8 @@ in the wire form of <code>unshackle/core/wire.py</code>. To set up <code>dl --re
 <li><strong>API key and owner.</strong> Each request carries the API key in <code>X-Secret-Key</code> (see
   <a href="../authentication/">Authentication</a>). A request without a valid API key gets <code>401</code> from the
   authentication middleware, in its own error shape. A remote session belongs to the API key and the IP address
-  that created it. A request from another API key or another IP address gets <code>403 FORBIDDEN</code>. A
+  that created it, and on an API key with <code>shared: true</code> also to its <code>X-Client-Id</code> value. A request
+  from another API key, IP address or <code>X-Client-Id</code> value gets <code>403 FORBIDDEN</code>. A
   remote session that does not exist, or that ended, gets <code>404 SESSION_NOT_FOUND</code>.</li>
 <li><strong>Errors.</strong> A failure is the <a href="../errors/#the-standard-error-shape">standard error body</a> with an
   <code>error_code</code> from <code>APIErrorCode</code>. The server never answers with a <code>5xx</code> status.</li>
@@ -3342,7 +3373,7 @@ and <code>keys/bad</code>) of a remote session whose client never opened the cha
 <tr>
 <td><code>403</code></td>
 <td><code>FORBIDDEN</code></td>
-<td>The remote session belongs to another API key or IP address.</td>
+<td>The remote session belongs to another API key, IP address or <code>X-Client-Id</code> value.</td>
 </tr>
 <tr>
 <td><code>404</code></td>
@@ -3415,8 +3446,9 @@ for example when a service merges a second manifest under the same URL. <code>tr
 that each entry restores, and the client matches such a track only in the manifest of that entry. For
 DASH, <code>filtered_period_ids</code> names the filtered periods, which the download skips.
 <code>track_manifests</code> holds a one-track fragment for each track that the manifest cannot identify, such
-as an AdaptationSet that the service built itself. The client parses that fragment in place of the
-whole manifest. The fragment starts at the period of the track and keeps the content periods after it.</p>
+as an AdaptationSet that the service built itself, or a DASH track with no language (<code>und</code>). The
+client parses that fragment in place of the whole manifest. The fragment starts at the period of the
+track and keeps the content periods after it.</p>
 <p><code>hls_playlists</code> holds the media playlist text of each HLS track that the service holds as text, with
 the URL of the track. A <code>file:</code> URL is never sent: such an entry has <code>url</code> set to <code>null</code>. The client
 keeps an entry only when it parses as a media playlist whose segment URIs are absolute <code>http</code> or
@@ -3646,7 +3678,8 @@ for the service certificate in place of a licence.</p>
 </div>
 <p><strong>Server-CDM mode</strong> (<code>mode: "server_cdm"</code>) licenses on the server with the device of the API key and
 returns the content keys. Use <code>track_id</code> for one track or <code>track_ids</code> for a batch. The server vault
-answers first. In a client-device or lent-device remote session with <code>server_vault</code>, this mode
+answers first, and the server stores each content key that it licenses in its vaults, except one with a
+stand-in KID. In a client-device or lent-device remote session with <code>server_vault</code>, this mode
 answers only from the server vault.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="8:2"><input checked="checked" id="__tabbed_8_1" name="__tabbed_8" type="radio" /><input id="__tabbed_8_2" name="__tabbed_8" type="radio" /><div class="tabbed-labels"><label for="__tabbed_8_1">Single: Response <code>200</code></label><label for="__tabbed_8_2">Batch: Response <code>200</code></label></div>
 <div class="tabbed-content">
@@ -3686,7 +3719,7 @@ answers only from the server vault.</p>
 </tr>
 <tr>
 <td><code>drm_type</code></td>
-<td><code>widevine</code> (default), <code>playready</code>, or the id of a DRM plugin that both peers load. In server-CDM mode the server's <code>cdm</code> mapping for the service decides the DRM system, and the response <code>drm_type</code> names the system that licensed. A mapping with a device for each system takes the system of the device that the remote session loaded. With no mapping, the client's value decides when the track carries that system; else a system that the track carries decides, PlayReady first. A track whose DRM is a whole-file cipher takes <code>clearkeyctr</code> with no <code>pssh</code>: the service on the server licenses it. A track of a DRM plugin that licenses locally takes the plugin id with no <code>pssh</code> and <code>mode</code> <code>server_cdm</code>: the server answers in <code>keys</code> with the content key from a server vault or from a licence of its own plugin device, only in a server-CDM remote session, and only under the licence cap. A track of a DRM plugin that licenses through the service takes <code>cenckeys</code> in the same way: the server licenses it through the service callback, and the client never sends a challenge.</td>
+<td><code>widevine</code> (default), <code>playready</code>, or the id of a DRM plugin that both peers load. In server-CDM mode the server's <code>cdm</code> mapping for the service decides the DRM system, and the response <code>drm_type</code> names the system that licensed. A mapping with a device for each system takes the system of the device that the remote session loaded. With no mapping, the client's value decides when the track carries that system; else a system that the track carries decides, PlayReady first. A track whose DRM is a whole-file cipher takes <code>clearkeyctr</code> with no <code>pssh</code>: the service on the server licenses it. A plugin DRM with a whole-file AES-CTR cipher goes in the track list as such a cipher, so the client needs no plugin, and the server licenses it through the service callback under the licence cap. A track of a DRM plugin that licenses locally takes the plugin id with no <code>pssh</code> and <code>mode</code> <code>server_cdm</code>: the server answers in <code>keys</code> with the content key from a server vault or from a licence of its own plugin device, only in a server-CDM remote session, and only under the licence cap. A track of a DRM plugin that licenses through the service takes <code>cenckeys</code> in the same way: the server licenses it through the service callback, and the client never sends a challenge.</td>
 </tr>
 <tr>
 <td><code>mode</code></td>
@@ -3702,7 +3735,7 @@ answers only from the server vault.</p>
 </tr>
 <tr>
 <td><code>vault_keys</code> (response)</td>
-<td>The KIDs whose content key came from a server vault, not the CDM. The client proves such a content key with a decode before it trusts it. Absent when each content key came from the CDM.</td>
+<td>The KIDs whose content key came from a server vault, not from a licence of this remote session. The client proves such a content key with a decode before it trusts it. Absent when each content key came from a licence.</td>
 </tr>
 <tr>
 <td><code>capped_tracks</code> (response)</td>
@@ -3788,8 +3821,20 @@ answers only from the server vault.</p>
 <td><code>DRM_ERROR</code></td>
 <td>The server could not license the track.</td>
 </tr>
+<tr>
+<td><code>424</code></td>
+<td><code>NETWORK_ERROR</code>, <code>SERVICE_UNAVAILABLE</code></td>
+<td>The service could not reach its licence server, or the licence server answered <code>503</code>. Retryable.</td>
+</tr>
+<tr>
+<td><code>429</code></td>
+<td><code>RATE_LIMITED</code></td>
+<td>The licence server of the service answered <code>429</code>. Retryable.</td>
+</tr>
 </tbody>
 </table>
+<p>A failed service licence keeps the error code that the failure names, with the status of that code.
+A service failure that names no code is <code>SERVICE_ERROR</code>: the server does not take a code from the words of the message.</p>
 <h3 id="post-apisessionsession_idkeys"><code>POST /api/session/{session_id}/keys</code><a class="headerlink" href="#post-apisessionsession_idkeys" title="Permanent link">&para;</a></h3>
 <p>Store the content keys that the client proved on a track and that the server did not serve to this
 remote session (<code>TrackKeys</code>). The server stores a content key only for a KID that a track of the
@@ -3825,8 +3870,9 @@ without FFmpeg does not send it.</p>
 <h3 id="post-apisessionsession_idkeysbad"><code>POST /api/session/{session_id}/keys/bad</code><a class="headerlink" href="#post-apisessionsession_idkeysbad" title="Permanent link">&para;</a></h3>
 <p>Report a content key from <code>vault_keys</code> that did not decrypt the track (<code>BadKeyReport</code>). The server
 flags the pair in each local vault that it holds and reports it to the vault that served it, and the
-next licence for that KID reaches the CDM. When the CDM returns the same pair, the server removes the
-flag, because then the check of the client was wrong. A server with no local SQLite vault cannot store
+next licence for that KID reaches the CDM or the DRM plugin. When the CDM returns the same pair, the server
+removes the flag, because then the check of the client was wrong. A DRM plugin licence that returns the pair
+does not remove the flag, and the server stores the pair in no vault. A server with no local SQLite vault cannot store
 the flag. The server accepts a report only for a pair that it served to that remote session. The
 client never learns the server vault names.</p>
 <div class="language-json highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"kid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;kid_hex&gt;"</span><span class="p">,</span><span class="w"> </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;key_hex&gt;"</span><span class="w"> </span><span class="p">}</span>
@@ -3843,7 +3889,7 @@ client never learns the server vault names.</p>
 <tr>
 <td><code>200</code></td>
 <td>-</td>
-<td><code>{"flagged": true}</code>: the pair is flagged. <code>{"flagged": false}</code>: the CDM licensed the pair, so it is not flagged.</td>
+<td><code>{"flagged": true}</code>: the pair is flagged. <code>{"flagged": false}</code>: a licence of this remote session gave the pair, so it is not flagged.</td>
 </tr>
 <tr>
 <td><code>400</code></td>

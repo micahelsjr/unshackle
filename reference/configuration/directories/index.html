@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../../assets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -597,6 +597,8 @@
       
         
       
+        
+      
     
     
     
@@ -845,6 +847,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../guide/themes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../guide/troubleshooting/" class="md-nav__link">
         
   
@@ -898,7 +928,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -920,14 +950,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2123,7 +2153,7 @@ defaults relative to the installed package, and passes every user-settable path 
 <td>path</td>
 <td><code>&lt;data&gt;/cache</code></td>
 <td style="text-align: center;">Yes</td>
-<td>Generic cache, title cache, and the update-check store.</td>
+<td>Generic cache, title cache, the update-check store, and the binaries that a zip DRM plugin extracts.</td>
 </tr>
 <tr>
 <td><code>cookies</code></td>
@@ -2173,6 +2203,13 @@ defaults relative to the installed package, and passes every user-settable path 
 <td><code>&lt;data&gt;/DCSL</code></td>
 <td style="text-align: center;">Yes</td>
 <td>DCSL data.</td>
+</tr>
+<tr>
+<td><code>themes</code></td>
+<td>path</td>
+<td><code>&lt;data&gt;/themes/custom</code></td>
+<td style="text-align: center;">Yes</td>
+<td>Your <a href="../../../guide/themes/">theme files</a> (<code>&lt;name&gt;.yaml</code>).</td>
 </tr>
 <tr>
 <td><code>commands</code></td>
@@ -2318,7 +2355,7 @@ each value verbatim (no path processing). It fills in braced fields like <code>{
 <td><code>debug_log</code></td>
 <td>str</td>
 <td><code>"unshackle_debug_{service}_{time}.jsonl"</code></td>
-<td>Structured debug log, under <code>directories.logs</code>.</td>
+<td>Structured debug log, under <code>directories.logs</code>. With <code>{time}</code>, each run gets its own file: unshackle adds <code>-2</code>, <code>-3</code>, and so on to a name in use. Without it, each run appends to the same file.</td>
 </tr>
 <tr>
 <td><code>config</code></td>

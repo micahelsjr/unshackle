@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../../assets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -597,6 +597,8 @@
       
         
       
+        
+      
     
     
     
@@ -845,6 +847,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../guide/themes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../guide/troubleshooting/" class="md-nav__link">
         
   
@@ -898,7 +928,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -920,14 +950,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2482,6 +2512,8 @@ stable across releases.</p>
 <p>For each error response, the server logs one <code>WARNING</code> line on the <code>api</code> logger:</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Error ref 7f3a2c: SERVICE_ERROR 422 POST /api/session/&lt;id&gt;/license service=EXAMPLE user=alice: Licence request failed: ...
 </span></code></pre></div>
+<p>On an API key with <code>shared: true</code>, <code>user</code> also gives the <code>X-Client-Id</code> value and the UTC time the request
+arrived: <code>user=tier1 member=&lt;id&gt; at=2026-12-16T17:00:00Z</code>.</p>
 <p>Search the server log for <code>Error ref &lt;ref&gt;</code>. The handler's traceback, when there is one,
 is directly above that line. The <a href="../dashboard/">server dashboard</a> log view also shows it.</p>
 <h3 id="the-details-object">The <code>details</code> object<a class="headerlink" href="#the-details-object" title="Permanent link">&para;</a></h3>
@@ -2763,6 +2795,9 @@ exception that is not an <code>APIError</code> bubbles up, the server gives it a
 <p>Categorised errors include a <code>reason</code> tag inside <code>details</code> (such as
 <code>"network_connectivity"</code> or <code>"drm_failure"</code>) so a client can react without parsing
 the message text.</p>
+<p><strong>Licence and download worker failures.</strong> The licence route of a remote session and a failed
+download worker use step 1 only. A failure that names no code gets <code>SERVICE_ERROR</code> on the
+licence route and <code>WORKER_ERROR</code> in a download job, whatever its message says.</p>
 <p><strong>Invalid JSON bodies.</strong> If a <code>POST</code> endpoint receives a body that is not valid JSON,
 the server returns <code>INVALID_INPUT</code> (400) with the parse error in
 <code>details.error</code>:</p>
